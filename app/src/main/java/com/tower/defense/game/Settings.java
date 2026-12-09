@@ -36,16 +36,44 @@ public final class Settings {
         delaytime = p.getInteger("delaytime", 60);
         jenisQua = p.getInteger("jenisQua", 3);
         adaEfek = p.getBoolean("adaEfek", true);
-        String s = p.getString("scores", "");
-        for (String line : s.split("\n")) {
+        scores.addAll(parseScores(p.getString("scores", "")));
+    }
+
+    /** Maximum number of high scores kept. */
+    public static final int MAX_SCORES = 10;
+
+    /** Reads the stored high-score text: one "name|level|score|map|time" line per entry; bad lines are skipped. */
+    static Array<Score> parseScores(String text) {
+        Array<Score> out = new Array<>();
+        for (String line : text.split("\n")) {
             String[] t = line.split("\\|");
             if (t.length == 5) {
                 try {
-                    scores.add(new Score(t[0], t[1], Integer.parseInt(t[2]), t[3], Long.parseLong(t[4])));
+                    out.add(new Score(t[0], t[1], Integer.parseInt(t[2]), t[3], Long.parseLong(t[4])));
                 } catch (NumberFormatException ignored) {
                 }
             }
         }
+        return out;
+    }
+
+    /** The inverse of {@link #parseScores(String)}. */
+    static String formatScores(Array<Score> list) {
+        StringBuilder sb = new StringBuilder();
+        for (Score s : list) sb.append(s.name).append('|').append(s.level).append('|').append(s.score).append('|').append(s.map).append('|').append(s.time).append('\n');
+        return sb.toString();
+    }
+
+    /**
+     * Adds a score: separator characters in the name become spaces, an empty name becomes "PLAYER", the list
+     * is sorted highest first (equal scores keep their order) and cut to {@link #MAX_SCORES}.
+     */
+    static void insertScore(Array<Score> list, String name, String level, int score, String map, long time) {
+        name = name.replace('|', ' ').replace('\n', ' ').trim();
+        if (name.isEmpty()) name = "PLAYER";
+        list.add(new Score(name, level, score, map, time));
+        list.sort((a, b) -> Integer.compare(b.score, a.score));
+        while (list.size > MAX_SCORES) list.pop();
     }
 
     /** Same validation as the original start/back buttons: < 10, > 180 or not a number resets to 60. */
@@ -54,11 +82,7 @@ public final class Settings {
     }
 
     public void addScore(String name, String level, int score, String map) {
-        name = name.replace('|', ' ').replace('\n', ' ').trim();
-        if (name.isEmpty()) name = "PLAYER";
-        scores.add(new Score(name, level, score, map, System.currentTimeMillis()));
-        scores.sort((a, b) -> Integer.compare(b.score, a.score));
-        while (scores.size > 10) scores.pop();
+        insertScore(scores, name, level, score, map, System.currentTimeMillis());
         save();
     }
 
@@ -68,9 +92,7 @@ public final class Settings {
         p.putInteger("delaytime", delaytime);
         p.putInteger("jenisQua", jenisQua);
         p.putBoolean("adaEfek", adaEfek);
-        StringBuilder sb = new StringBuilder();
-        for (Score s : scores) sb.append(s.name).append('|').append(s.level).append('|').append(s.score).append('|').append(s.map).append('|').append(s.time).append('\n');
-        p.putString("scores", sb.toString());
+        p.putString("scores", formatScores(scores));
         p.flush();
     }
 }

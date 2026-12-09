@@ -14,6 +14,7 @@ import com.tower.defense.game.Settings;
 import com.tower.defense.game.StrategyDefenseGame;
 import com.tower.defense.game.gfx.Anim;
 import com.tower.defense.game.gfx.Ui;
+import java.util.Locale;
 
 /**
  * Root frames 91-96 and 98-101 of the SWF.
@@ -106,7 +107,9 @@ public final class MenuScreen extends ScreenAdapter {
     private void row(float top, String[] ids, int[] symbols, float maxStep) {
         float step = Math.min(maxStep, (ui.w - 40) / ids.length);
         float x0 = ui.w / 2f - step * (ids.length - 1) / 2f;
-        for (int k = 0; k < ids.length; k++) button(ids[k], symbols[k], x0 + k * step, top, 0.566f * BIG);
+        // on narrow (4:3) screens the spacing shrinks; shrink the buttons with it so labels do not overlap
+        float s = 0.566f * BIG * Math.min(1f, step / maxStep);
+        for (int k = 0; k < ids.length; k++) button(ids[k], symbols[k], x0 + k * step, top, s);
     }
 
     /** x for "back" style buttons, parked in the extended area right of the original stage */
@@ -194,11 +197,11 @@ public final class MenuScreen extends ScreenAdapter {
     }
 
     private float tx(float sx) {
-        return stageFrame() ? sx * 800f / Gdx.graphics.getWidth() : ui.ux(sx);
+        return stageFrame() ? ui.areaX(sx) * 800f / ui.screenW() : ui.ux(sx);
     }
 
     private float ty(float sy) {
-        return stageFrame() ? sy * 800f / Gdx.graphics.getWidth() + scroll : ui.uy(sy);
+        return stageFrame() ? ui.areaY(sy) * 800f / ui.screenW() + scroll : ui.uy(sy);
     }
 
     private float maxScroll() {
@@ -243,12 +246,12 @@ public final class MenuScreen extends ScreenAdapter {
                     return true;
                 }
                 if (stageFrame()) {
-                    if (!scrolling && Math.abs(sy - downSY) > Gdx.graphics.getHeight() * 0.02f) {
+                    if (!scrolling && Math.abs(sy - downSY) > ui.screenH() * 0.02f) {
                         scrolling = true;
                         pressed = null;
                     }
                     if (scrolling) {
-                        scroll = MathUtils.clamp(scroll - (sy - lastSY) * 800f / Gdx.graphics.getWidth(), 0, maxScroll());
+                        scroll = MathUtils.clamp(scroll - (sy - lastSY) * 800f / ui.screenW(), 0, maxScroll());
                     }
                     lastSY = sy;
                 } else if (pressed != null && !pressed.r.contains(x, ty(sy))) {
@@ -396,7 +399,7 @@ public final class MenuScreen extends ScreenAdapter {
                     }, "YOUR NAME", wnama, "");
                 } else if (id.equals("submit") && !submitted) {
                     submitted = true;
-                    st.addScore(wnama, g.xlevel.toUpperCase(), g.lastScore, g.data.maps[g.jenisMaping].name);
+                    st.addScore(wnama, g.xlevel.toUpperCase(Locale.ROOT), g.lastScore, g.data.maps[g.jenisMaping].name);
                 }
                 break;
             default:
@@ -409,8 +412,7 @@ public final class MenuScreen extends ScreenAdapter {
 
     @Override
     public void render(float delta) {
-        Gdx.gl.glClearColor(0, 0, 0, 1);
-        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+        ui.beginFrame(0, 0, 0);
         g.assets.applyQuality(g.settings.jenisQua); // Flash _quality is global
         if (stageFrame()) {
             renderMapSelect();
@@ -470,7 +472,7 @@ public final class MenuScreen extends ScreenAdapter {
     private void renderMapSelect() {
         ui.beginStage(scroll);
         ui.drawStageImageFull("menu_93#" + (g.jenisLand - 1));
-        ui.text("LEVEL: " + g.xlevel.toUpperCase(), 243, 55, 24, Color.WHITE, Align.left);
+        ui.text("LEVEL: " + g.xlevel.toUpperCase(Locale.ROOT), 243, 55, 24, Color.WHITE, Align.left);
         for (int k = 1; k <= 3; k++) drawOption(k == 1 ? 337.1f : k == 2 ? 437.1f : 531.1f, 103.1f, g.jenisLand == k, 1.367f);
         if (pressed != null) ui.rect(pressed.r.x, pressed.r.y, pressed.r.width, pressed.r.height, PRESS);
         float mx = maxScroll();
@@ -518,15 +520,15 @@ public final class MenuScreen extends ScreenAdapter {
     private static final Color KEY_BORDER = new Color(0.85f, 0.85f, 0.85f, 1f);
     private static final Color DIM = new Color(0, 0, 0, 0.7f);
     private static final Color WARN = new Color(1f, 0.45f, 0.35f, 1f);
-    private boolean keypad, keyFresh;
-    private String keyEntry = "", keyPressed;
+    private boolean keypad;
+    private String keyPressed;
+    private final DelayEntry delayEntry = new DelayEntry();
     private final Rectangle keyPanel = new Rectangle(), keyField = new Rectangle(), keyCancel = new Rectangle();
     private final Rectangle[] keyRects = new Rectangle[KEYS.length];
 
     private void openKeypad() {
         keypad = true;
-        keyFresh = true; // the first digit replaces the current value
-        keyEntry = String.valueOf(g.settings.delaytime);
+        delayEntry.open(g.settings.delaytime);
         keyPressed = null;
         pressed = null;
         float cx = ui.w / 2f, kw = 120, kh = 58, gap = 12;
@@ -552,32 +554,19 @@ public final class MenuScreen extends ScreenAdapter {
         return null;
     }
 
-    private static boolean validEntry(String e) {
-        if (e.isEmpty()) return false;
-        int v = Integer.parseInt(e);
-        return v >= 10 && v <= 180;
-    }
-
     private void pressKey(String k) {
-        g.audio.klik();
-        switch (k) {
-            case "CANCEL":
-                closeKeypad();
+        switch (delayEntry.press(k)) {
+            case CANCEL:
+                closeKeypad(); // plays the click
                 break;
-            case "DEL":
-                keyFresh = false;
-                if (!keyEntry.isEmpty()) keyEntry = keyEntry.substring(0, keyEntry.length() - 1);
-                break;
-            case "OK":
-                if (!validEntry(keyEntry)) break;
-                g.settings.delaytime = Integer.parseInt(keyEntry);
+            case ACCEPT:
+                g.audio.klik();
+                g.settings.delaytime = delayEntry.value();
                 g.settings.save();
                 keypad = false;
                 break;
             default:
-                if (keyFresh) keyEntry = "";
-                keyFresh = false;
-                if (keyEntry.length() < 3 && !(keyEntry.isEmpty() && k.equals("0"))) keyEntry += k;
+                g.audio.klik();
                 break;
         }
     }
@@ -593,11 +582,12 @@ public final class MenuScreen extends ScreenAdapter {
         Anim title = g.assets.anim("dlg_delay_title");
         float ts = 1.5f;
         drawAt("dlg_delay_title", cx - title.width(0) * ts / 2f, 50, ts, ts);
-        boolean ok = validEntry(keyEntry);
+        String keyEntry = delayEntry.text();
+        boolean ok = delayEntry.valid();
         ui.text(keyEntry.isEmpty() || ok ? "10 - 180 SECONDS" : "ENTER 10 - 180", cx, 128, 20,
                 keyEntry.isEmpty() || ok ? Color.WHITE : WARN, Align.center);
         ui.rect(keyField.x, keyField.y, keyField.width, keyField.height, FIELD);
-        if (keyFresh) ui.rect(keyField.x + 4, keyField.y + 4, keyField.width - 8, keyField.height - 8, PRESS_DARK);
+        if (delayEntry.fresh()) ui.rect(keyField.x + 4, keyField.y + 4, keyField.width - 8, keyField.height - 8, PRESS_DARK);
         ui.text(keyEntry, cx, keyField.y + 6, 42, DARK, Align.center);
         for (int k = 0; k < KEYS.length; k++) drawKey(KEYS[k], keyRects[k], k == 11 && !ok);
         drawKey("CANCEL", keyCancel, false);

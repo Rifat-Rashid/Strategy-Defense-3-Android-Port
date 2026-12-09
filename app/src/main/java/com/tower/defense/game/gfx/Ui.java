@@ -2,6 +2,7 @@ package com.tower.defense.game.gfx;
 
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.graphics.GL20;
 import com.badlogic.gdx.graphics.OrthographicCamera;
 import com.badlogic.gdx.graphics.g2d.BitmapFont;
 import com.badlogic.gdx.graphics.g2d.GlyphLayout;
@@ -12,16 +13,30 @@ import com.badlogic.gdx.utils.Align;
 
 /**
  * Virtual UI space: height is always 600 (the SWF stage height), width follows the device aspect
- * ratio, so the game fills the whole screen with no letterboxing and no stretching. The original
- * 800x600 stage is centred horizontally at x = {@link #ox}; wider screens get extra room at the sides.
+ * ratio, so the game fills the whole screen with no stretching. The original 800x600 stage is centred
+ * horizontally at x = {@link #ox}; wider screens get extra room at the sides.
+ *
+ * <p>The game area is limited to aspect ratios between {@link #MIN_ASPECT} (the original 4:3 stage) and
+ * {@link #MAX_ASPECT} (the width of the widened menu art). Outside that range, e.g. a tablet in
+ * portrait or a free-form window (Android 16+ ignores the landscape lock on large screens), the area is
+ * centred with black bars. Screen code must use {@link #screenW()}, {@link #screenH()}, {@link #ux},
+ * {@link #uy} and {@link #beginFrame} instead of the raw back-buffer size.
  */
 public final class Ui {
     public static final float H = 600;
+    /** narrowest game area: the original 800x600 stage */
+    public static final float MIN_ASPECT = 800f / 600f;
+    /** widest game area: the widened menu backgrounds are 1520 stage units wide */
+    public static final float MAX_ASPECT = 1520f / 600f;
     public float w;
     /** x of the original stage's left edge in UI space */
     public float ox;
     /** screen pixels per UI unit */
     public float px;
+    /** game area in screen pixels: left, top (from the top edge, like input), width, height */
+    private int areaX, areaTop, areaW, areaH;
+    /** full back-buffer size */
+    private int fullW, fullH;
     public final OrthographicCamera cam = new OrthographicCamera();
     public final SpriteBatch batch;
     public final Assets assets;
@@ -34,12 +49,61 @@ public final class Ui {
     }
 
     public void resize(int sw, int sh) {
-        if (sh <= 0) return;
-        px = sh / H;
-        w = sw / px;
+        if (sh <= 0 || sw <= 0) return;
+        fullW = sw;
+        fullH = sh;
+        float aspect = (float) sw / sh;
+        if (aspect < MIN_ASPECT) {          // too tall: bars above and below
+            areaW = sw;
+            areaH = Math.round(sw / MIN_ASPECT);
+        } else if (aspect > MAX_ASPECT) {   // too wide: bars left and right
+            areaH = sh;
+            areaW = Math.round(sh * MAX_ASPECT);
+        } else {
+            areaW = sw;
+            areaH = sh;
+        }
+        areaX = (sw - areaW) / 2;
+        areaTop = (sh - areaH) / 2;
+        px = areaH / H;
+        w = areaW / px;
         ox = (w - 800) / 2f;
         cam.setToOrtho(true, w, H);
         cam.update();
+    }
+
+    /** Width of the game area in screen pixels. */
+    public int screenW() {
+        return areaW;
+    }
+
+    /** Height of the game area in screen pixels. */
+    public int screenH() {
+        return areaH;
+    }
+
+    /** True when the game area does not cover the whole screen. */
+    public boolean boxed() {
+        return areaW != fullW || areaH != fullH;
+    }
+
+    /**
+     * Starts a frame: clears the bars (if any) to black, clears the game area to the given colour and
+     * restricts drawing to the game area.
+     */
+    public void beginFrame(float r, float g, float b) {
+        int glY = fullH - areaTop - areaH;
+        if (boxed()) {
+            Gdx.gl.glViewport(0, 0, fullW, fullH);
+            Gdx.gl.glClearColor(0, 0, 0, 1);
+            Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+            Gdx.gl.glEnable(GL20.GL_SCISSOR_TEST);
+            Gdx.gl.glScissor(areaX, glY, areaW, areaH);
+        }
+        Gdx.gl.glClearColor(r, g, b, 1);
+        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+        if (boxed()) Gdx.gl.glDisable(GL20.GL_SCISSOR_TEST);
+        Gdx.gl.glViewport(areaX, glY, areaW, areaH);
     }
 
     public void begin() {
@@ -63,12 +127,12 @@ public final class Ui {
 
     /** stage units (800 wide) per screen... scale of the 800x600 stage when it fills the screen width */
     public float stageScale() {
-        return Gdx.graphics.getWidth() / 800f / px;
+        return areaW / 800f / px;
     }
 
     /** visible stage height (in stage units) when the stage fills the screen width */
     public float stageViewH() {
-        return 800f * Gdx.graphics.getHeight() / Gdx.graphics.getWidth();
+        return 800f * areaH / areaW;
     }
 
     /**
@@ -81,7 +145,7 @@ public final class Ui {
         stageCam.position.set(400, scroll + vh / 2f, 0);
         stageCam.update();
         savedPx = px;
-        px = Gdx.graphics.getWidth() / 800f;
+        px = areaW / 800f;
         stageMode = true;
         batch.setProjectionMatrix(stageCam.combined);
         batch.setColor(Color.WHITE);
@@ -96,13 +160,24 @@ public final class Ui {
         batch.draw(r, -a[0] / zoom, -a[1] / zoom, a[3] / zoom, a[4] / zoom);
     }
 
-    /** screen pixel x -> UI x */
+    /** screen pixel x (input coordinates) -> UI x */
     public float ux(float sx) {
-        return sx / px;
+        return (sx - areaX) / px;
     }
 
+    /** screen pixel y (input coordinates, from the top) -> UI y */
     public float uy(float sy) {
-        return sy / px;
+        return (sy - areaTop) / px;
+    }
+
+    /** screen pixel x -> x relative to the game area's left edge, in screen pixels */
+    public float areaX(float sx) {
+        return sx - areaX;
+    }
+
+    /** screen pixel y -> y relative to the game area's top edge, in screen pixels */
+    public float areaY(float sy) {
+        return sy - areaTop;
     }
 
     /**

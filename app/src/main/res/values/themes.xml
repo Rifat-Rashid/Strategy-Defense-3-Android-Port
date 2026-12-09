@@ -1,11 +1,13 @@
 <resources>
-    <style name="Theme.StrategyDefense" parent="android:Theme.Material.NoActionBar">
+    <!-- Full-screen, no title, black window behind the GL surface. -->
+    <style name="Base.Theme.StrategyDefense" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowFullscreen">true</item>
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowBackground">@android:color/black</item>
-        <item name="android:windowLayoutInDisplayCutoutMode">always</item>
         <item name="android:windowDrawsSystemBarBackgrounds">false</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>
+
+    <style name="Theme.StrategyDefense" parent="Base.Theme.StrategyDefense" />
 </resources>

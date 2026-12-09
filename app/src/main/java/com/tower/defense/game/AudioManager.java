@@ -1,5 +1,7 @@
 package com.tower.defense.game;
 
+import com.tower.defense.game.sim.SoundSink;
+
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.audio.Music;
 import com.badlogic.gdx.audio.Sound;
@@ -17,7 +19,7 @@ import com.badlogic.gdx.utils.ObjectMap;
  * {@link #PER_SOUND_PER_TICK} starts of one sound and {@link #TOTAL_PER_TICK} starts in total per
  * simulation frame, so special weapons do not flood the mixer.
  */
-public final class AudioManager implements Disposable {
+public final class AudioManager implements SoundSink, Disposable {
     private static final int PER_SOUND_PER_TICK = 3;
     private static final int TOTAL_PER_TICK = 10;
 
@@ -72,6 +74,7 @@ public final class AudioManager implements Disposable {
     }
 
     /** Plays a linked sound by its linkage name (e.g. "backPanah", "klik"). */
+    @Override
     public void play(String name) {
         if (suspended || settings.volum2 <= 0) return;
         Sound s = sounds.get(name);
@@ -84,12 +87,15 @@ public final class AudioManager implements Disposable {
     }
 
     // ---- frame-1 helper functions with their random variants ----
+    @Override
     public void backMati() { play("backMati" + (MathUtils.random(4) + 1)); }
     public void backGun() { play("backGun" + (MathUtils.random(4) + 1)); }
     public void backCanon() { play("backCanon" + (MathUtils.random(2) + 1)); }
+    @Override
     public void backLedak() { play("backLedak" + (MathUtils.random(6) + 1)); }
     public void backMisil() { play("backMisil" + (MathUtils.random(1) + 1)); }
 
+    @Override
     public void backDarah() {
         int rand = MathUtils.random(5);
         if (rand == 3) play("backDarah");
@@ -97,6 +103,7 @@ public final class AudioManager implements Disposable {
     }
 
     /** Dispatches a sound helper by its ActionScript function name. */
+    @Override
     public void call(String fn) {
         switch (fn) {
             case "backMati": backMati(); break;
@@ -109,10 +116,12 @@ public final class AudioManager implements Disposable {
         }
     }
 
+    @Override
     public void klik() { play("klik"); }
     public void over() { play("over"); }
 
     /** Called once per simulation frame to reset the polyphony window. */
+    @Override
     public void tick() {
         tickCounts.clear();
         tickTotal = 0;

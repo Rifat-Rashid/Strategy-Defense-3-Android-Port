@@ -5,7 +5,6 @@ lines.  This module turns a function body into a nested list/dict AST that
 extract_ai.py and data_extract.py walk.  No gameplay knowledge lives here.
 """
 import os
-import re
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 AS_PATH = os.path.join(ROOT, "reverse_engineering", "actionscript_deobf",
