@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.tower.defense"
+        applicationId = "com.tower.defense.r"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
