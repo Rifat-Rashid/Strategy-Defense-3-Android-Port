@@ -1,0 +1,6 @@
+castlebar_p_frame ; #2133 ; 2.9 ; frame 1 0 ; hide=1
+castlebar_p_fill ; #2132 ; 2.9 ; frame 1 0
+castlebar_e_frame ; #1208 ; 2.9 ; frame 1 0 ; hidename=bar_mc
+ui_slider_knob ; #1686 ; 1.8 ; frame 1 0
+castlebar_e_fill ; #1206 ; 2.9 ; frame 1 0
+muncul_bar_e ; #1772 ; 1.3 ; frame 1 0

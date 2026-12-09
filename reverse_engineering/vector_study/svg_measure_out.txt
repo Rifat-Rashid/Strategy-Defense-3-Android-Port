@@ -1,0 +1,15 @@
+bitmap-filled min 19677422
+bitmap-filled min+deflate 13717817
+bitmap-filled min+deflate,no-b64 227304
+bitmap-filled min,no-b64 721846
+bitmap-filled n 219
+bitmap-filled raw 19708808
+pure vector min 22520528
+pure vector min+deflate 6849067
+pure vector min+deflate,no-b64 6849067
+pure vector min,no-b64 22520528
+pure vector n 980
+pure vector raw 22670953
+solid-ish zip of all minified svgs (b64 stripped): 7178423
+concatenated min no-b64 23242374 deflate9 6371415
+pure vector: deflated bytes per edge 6.97

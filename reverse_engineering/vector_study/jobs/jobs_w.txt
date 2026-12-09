@@ -1,0 +1,15 @@
+w_tower1 ; tower1_mc ; 4 ; frame 1 0
+w_tower2 ; tower2_mc ; 4 ; frame 1 0
+w_tower3 ; tower3_mc ; 4 ; frame 1 0
+w_tower4 ; tower4_mc ; 4 ; frame 1 0
+w_tower5 ; tower5_mc ; 4 ; frame 1 0
+w_tower6 ; tower6_mc ; 4 ; frame 1 0
+w_tower7 ; tower7_mc ; 4 ; frame 1 0
+w_tower8 ; tower8_mc ; 4 ; frame 1 0
+w_tower9 ; tower9_mc ; 4 ; frame 1 0
+w_tower10 ; tower10_mc ; 4 ; frame 1 0
+w_tower11 ; tower11_mc ; 4 ; frame 1 0
+w_tower12 ; tower12_mc ; 4 ; frame 1 0
+w_tower13 ; tower13_mc ; 4 ; frame 1 0
+w_tower14 ; tower14_mc ; 4 ; frame 1 0
+w_tower15 ; tower15_mc ; 4 ; frame 1 0

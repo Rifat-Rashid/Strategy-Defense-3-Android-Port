@@ -1,0 +1,8 @@
+game.png orig 1644334 optimize 1344778 opt+zeroT 1245274 q256 237936 q PSNR 34.0 maxdiff 103 4444 PSNR 39.0 t_opt 0.8s t_q 0.0s
+game2.png orig 2302987 optimize 1607298 opt+zeroT 1522888 q256 309637 q PSNR 31.5 maxdiff 83 4444 PSNR 38.2 t_opt 1.2s t_q 0.0s
+game3.png orig 2417200 optimize 2181998 opt+zeroT 1988622 q256 378509 q PSNR 31.2 maxdiff 88 4444 PSNR 38.6 t_opt 1.1s t_q 0.0s
+game4.png orig 2129375 optimize 2249008 opt+zeroT 2062802 q256 368358 q PSNR 33.1 maxdiff 93 4444 PSNR 38.6 t_opt 0.9s t_q 0.0s
+game5.png orig 3052807 optimize 2841548 opt+zeroT 2611315 q256 442391 q PSNR 29.7 maxdiff 91 4444 PSNR 37.6 t_opt 1.1s t_q 0.0s
+game6.png orig 5209168 optimize 4637716 opt+zeroT 4292568 q256 787584 q PSNR 29.6 maxdiff 81 4444 PSNR 39.4 t_opt 1.3s t_q 0.0s
+game7.png orig 1357772 optimize 1166372 opt+zeroT 1060148 q256 200263 q PSNR 34.1 maxdiff 87 4444 PSNR 41.9 t_opt 0.4s t_q 0.0s
+TOTAL orig 18113643 lossless-opt 14783617 q256 2724678

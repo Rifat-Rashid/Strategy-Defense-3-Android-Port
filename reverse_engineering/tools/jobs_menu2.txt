@@ -1,0 +1,23 @@
+menu_91 ; root ; 1.8 ; frame 91 0 ; rect=0,0,800,600 hide=17,34,50,65,80,96,111,126,141,156
+menu_92 ; root ; 1.8 ; frame 92 0 ; rect=0,0,800,600 hide=15,31,47,63,79
+menu_94 ; root ; 1.8 ; frame 94 0 ; rect=0,0,800,600 hide=124
+menu_95 ; root ; 1.8 ; frame 95 0 ; rect=0,0,800,600 hide=13
+menu_96 ; root ; 1.8 ; frame 96 0 ; rect=0,0,800,600 hide=10,25,30,40,42,44,50,52,56,72
+menu_98 ; root ; 1.8 ; frame 98 0 ; rect=0,0,800,600 hide=4
+menu_99 ; root ; 1.8 ; frame 99 0 ; rect=0,0,800,600 hide=2,3,11
+menu_100 ; root ; 1.8 ; frame 100 0 ; rect=0,0,800,600 hide=4,5,6,7,11
+menu_101 ; root ; 1.8 ; frame 101 0 ; rect=0,0,800,600 hide=2,3,12,13,14,15,19
+btn_2359 ; #2359 ; 2.4 ; frames 1 2
+btn_2365 ; #2365 ; 2.4 ; frames 1 2
+btn_2369 ; #2369 ; 2.4 ; frames 1 2
+btn_2372 ; #2372 ; 2.4 ; frames 1 2
+btn_2377 ; #2377 ; 2.4 ; frames 1 2
+btn_2345 ; #2345 ; 2.4 ; frames 1 2
+btn_2384 ; #2384 ; 2.4 ; frames 1 2
+btn_2387 ; #2387 ; 2.4 ; frames 1 2
+btn_2390 ; #2390 ; 2.4 ; frames 1 2
+btn_2393 ; #2393 ; 2.4 ; frames 1 2
+btn_2396 ; #2396 ; 2.4 ; frames 1 2
+btn_2268 ; #2268 ; 2.4 ; frames 1 2
+btn_2498 ; #2498 ; 2.4 ; frames 1 2
+btn_2518 ; #2518 ; 2.4 ; frames 1 2

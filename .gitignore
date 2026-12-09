@@ -1,0 +1,39 @@
+# ---- Android / Gradle -------------------------------------------------------
+*.iml
+.gradle/
+.kotlin/
+/build/
+/app/build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.idea/
+.DS_Store
+*.jks
+*.keystore
+keystore.properties
+
+# ---- Original game material: never committed --------------------------------
+# Everything below is generated from YOUR copy of the original SWF by
+# reverse_engineering/tools/build_assets.sh and must stay out of the repository.
+*.swf
+/reverse_engineering/original/
+/reverse_engineering/actionscript/
+/reverse_engineering/actionscript_deobf/
+/reverse_engineering/assets/
+/reverse_engineering/screenshots/
+/reverse_engineering/evidence/
+/reverse_engineering/gameplay_traces/
+/reverse_engineering/pcode/
+/reverse_engineering/tools/out/
+/reverse_engineering/reports/structure.xml
+/reverse_engineering/reports/root_frames_dump.txt
+/reverse_engineering/reports/inventory.txt
+/reverse_engineering/reports/menu_layout_dump.txt
+/reverse_engineering/reports/header.txt
+/reverse_engineering/reports/*.log
+/reverse_engineering/vector_study/samples/
+/reverse_engineering/vector_study/img/
+/app/src/main/assets/
+/app/src/main/res/mipmap-*dpi/

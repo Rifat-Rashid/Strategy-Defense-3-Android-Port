@@ -1,0 +1,25 @@
+b'CWS' 5883044
+uncompressed 7308818
+DefineSound            count=    51 bytes=  2048209
+DefineShape3           count=   474 bytes=  1784854
+DefineBitsJPEG2        count=    18 bytes=   924274
+DefineShape2           count=   182 bytes=   656121
+DefineShape            count=   543 bytes=   654027
+DefineBitsJPEG3        count=    79 bytes=   406511
+DefineSprite           count=   639 bytes=   363863
+tag253                 count=    18 bytes=   210682
+DefineBitsLossless2    count=    50 bytes=   118122
+DoAction               count=    15 bytes=    25141
+DefineFont2            count=     5 bytes=    24579
+ExportAssets           count=  1343 bytes=    22113
+DefineButton2          count=    98 bytes=    21464
+DefineEditText         count=   280 bytes=    14113
+DefineText             count=   101 bytes=     9622
+PlaceObject2           count=   319 bytes=     7234
+RemoveObject2          count=   198 bytes=      792
+ShowFrame              count=   101 bytes=      202
+tag69                  count=     1 bytes=        6
+SoundStreamHead2       count=     1 bytes=        6
+tag9                   count=     1 bytes=        5
+tag255                 count=     1 bytes=        3
+tag0                   count=     1 bytes=        2

@@ -1,0 +1,9 @@
+hud_bar ; frame_mc ; 2 ; frame 1 0 ; hide=27,30,33,36,40,41,42,43,44,47,48,51,52,59,60,65,66,69,70,73,74,78,79,88,89,92,330,331,332
+hud_demo ; frame_mc ; 2 ; frame 10 0 ; hide=43,330,331,332
+ui_slider_track ; #1689 ; 1.8 ; frame 1 0 ; hide=2,4
+ui_slider_indi ; #1688 ; 1.8 ; frame 1 0
+menu_93 ; root ; 1.8 ; time 93 3 ; rect=0,0,800,600 hide=42,44,46,48
+menu_98 ; root ; 1.8 ; frame 98 0 ; rect=0,0,800,600
+menu_99 ; root ; 1.8 ; frame 99 0 ; rect=0,0,800,600 hide=2,3
+menu_100 ; root ; 1.8 ; frame 100 0 ; rect=0,0,800,600 hide=4,5,6,11
+menu_101 ; root ; 1.8 ; frame 101 0 ; rect=0,0,800,600 hide=2,3,12,13,14,19

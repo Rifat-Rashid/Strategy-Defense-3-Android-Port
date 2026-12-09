@@ -1,0 +1,7 @@
+t_rumput5_mc ; rumput5_mc ; 3.3 ; frames 1 2
+t_rumput2_mc ; rumput2_mc ; 3.3 ; frames 1 2
+t_tanah2_mc ; tanah2_mc ; 3.3 ; frames 1 2
+t_tanah4_mc ; tanah4_mc ; 3.3 ; frames 1 2
+t_es0_mc ; es0_mc ; 3.3 ; frames 1 2
+t_laut_mc ; laut_mc ; 3.3 ; frames 1 2
+t_jalan_mc ; jalan_mc ; 3.3 ; frames 1 2

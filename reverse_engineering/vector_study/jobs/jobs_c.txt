@@ -1,0 +1,2 @@
+c_istana1_mc ; istana1_mc ; 2.9 ; frames 1 65 ; hide=138,142
+c_istana2_mc ; istana2_mc ; 2.9 ; frames 1 65 ; hide=66,70

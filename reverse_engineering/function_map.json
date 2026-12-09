@@ -1,0 +1,1986 @@
+[
+ {
+  "name": "backMain",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 1,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xmusic",
+   "volum1"
+  ],
+  "constants": {
+   "attachSound": [
+    "backMain"
+   ],
+   "volumeVariable": "volum1",
+   "loops": "999 (music)"
+  },
+  "stateMutations": [
+   "myMusic (global Sound) replaced"
+  ],
+  "summary": "[VERIFIED] Stops current music, creates Sound(xmusic), attaches music \"backMain\", loops 999 times at volum1.",
+  "javaImplementation": "audio/AudioManager.backMain",
+  "status": "ported"
+ },
+ {
+  "name": "backMenu",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 9,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xmusic",
+   "volum1"
+  ],
+  "constants": {
+   "attachSound": [
+    "backMenu"
+   ],
+   "volumeVariable": "volum1",
+   "loops": "999 (music)"
+  },
+  "stateMutations": [
+   "myMusic (global Sound) replaced"
+  ],
+  "summary": "[VERIFIED] Stops current music, creates Sound(xmusic), attaches music \"backMenu\", loops 999 times at volum1.",
+  "javaImplementation": "audio/AudioManager.backMenu",
+  "status": "ported"
+ },
+ {
+  "name": "backPanah",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 17,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backPanah"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backPanah\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backPanah",
+  "status": "ported"
+ },
+ {
+  "name": "backBangun",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 24,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backBangun"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backBangun\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backBangun",
+  "status": "ported"
+ },
+ {
+  "name": "backPanah2",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 31,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backPanah2"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backPanah2\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backPanah2",
+  "status": "ported"
+ },
+ {
+  "name": "backApi",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 38,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backApi"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backApi\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backApi",
+  "status": "ported"
+ },
+ {
+  "name": "backBatu",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 45,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backBatu"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backBatu\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backBatu",
+  "status": "ported"
+ },
+ {
+  "name": "backSalju",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 52,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backSalju"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backSalju\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backSalju",
+  "status": "ported"
+ },
+ {
+  "name": "backAir",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 59,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backAir"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backAir\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backAir",
+  "status": "ported"
+ },
+ {
+  "name": "backPedang",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 66,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backPedang"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backPedang\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backPedang",
+  "status": "ported"
+ },
+ {
+  "name": "backPedang2",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 73,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backPedang2"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backPedang2\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backPedang2",
+  "status": "ported"
+ },
+ {
+  "name": "backMati",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 80,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backMati"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backMati1..5\" at volum2. variant backMati1..5 chosen with random(5)+1",
+  "javaImplementation": "audio/AudioManager.backMati",
+  "status": "ported"
+ },
+ {
+  "name": "backKuda",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 88,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backKuda"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backKuda\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backKuda",
+  "status": "ported"
+ },
+ {
+  "name": "backGun",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 95,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backGun"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backGun1..5\" at volum2. variant backGun1..5 (random(5)+1)",
+  "javaImplementation": "audio/AudioManager.backGun",
+  "status": "ported"
+ },
+ {
+  "name": "backGranat",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 103,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backGranat"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backGranat\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backGranat",
+  "status": "ported"
+ },
+ {
+  "name": "backCanon",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 110,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backCanon"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backCanon1..3\" at volum2. variant backCanon1..3 (random(3)+1)",
+  "javaImplementation": "audio/AudioManager.backCanon",
+  "status": "ported"
+ },
+ {
+  "name": "backLedak",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 118,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backLedak"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backLedak1..7\" at volum2. variant backLedak1..7 (random(7)+1)",
+  "javaImplementation": "audio/AudioManager.backLedak",
+  "status": "ported"
+ },
+ {
+  "name": "backBomb",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 126,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backBomb"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backBomb\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backBomb",
+  "status": "ported"
+ },
+ {
+  "name": "backBomb2",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 133,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backBomb2"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backBomb2\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backBomb2",
+  "status": "ported"
+ },
+ {
+  "name": "backMisil",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 140,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backMisil"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backMisil1..2\" at volum2. variant backMisil1..2 (random(2)+1)",
+  "javaImplementation": "audio/AudioManager.backMisil",
+  "status": "ported"
+ },
+ {
+  "name": "backLaser",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 148,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backLaser"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backLaser\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backLaser",
+  "status": "ported"
+ },
+ {
+  "name": "backListrik",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 155,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backListrik"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backListrik\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backListrik",
+  "status": "ported"
+ },
+ {
+  "name": "backSonic",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 162,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backSonic"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backSonic\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backSonic",
+  "status": "ported"
+ },
+ {
+  "name": "backIon1",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 169,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backIon1"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backIon1\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backIon1",
+  "status": "ported"
+ },
+ {
+  "name": "backIon2",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 176,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backIon2"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backIon2\" at volum2. ",
+  "javaImplementation": "audio/AudioManager.backIon2",
+  "status": "ported"
+ },
+ {
+  "name": "backDarah",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 183,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "backDarah",
+    "backDarah2"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] One-shot sound effect \"backDarah/backDarah2\" at volum2. plays backDarah when random(6)==3, backDarah2 when random(6)<=2, else silent",
+  "javaImplementation": "audio/AudioManager.backDarah",
+  "status": "ported"
+ },
+ {
+  "name": "over",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 201,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "over"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] UI feedback sound \"over\" at volum2 (rollover / click).",
+  "javaImplementation": "audio/AudioManager.over",
+  "status": "ported"
+ },
+ {
+  "name": "klik",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_1/DoAction.as",
+  "line": 208,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "Sound",
+   "xsound",
+   "volum2"
+  ],
+  "constants": {
+   "attachSound": [
+    "klik"
+   ],
+   "volumeVariable": "volum2",
+   "loops": "1"
+  },
+  "stateMutations": [
+   "mySound replaced"
+  ],
+  "summary": "[VERIFIED] UI feedback sound \"klik\" at volum2 (rollover / click).",
+  "javaImplementation": "audio/AudioManager.klik",
+  "status": "ported"
+ },
+ {
+  "name": "cekLand",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_93/DoAction.as",
+  "line": 1,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "jenisLand",
+   "option1..3",
+   "map1..map6"
+  ],
+  "constants": {},
+  "stateMutations": [
+   "option1..3 frames",
+   "map1..6 thumbnail frames = jenisLand"
+  ],
+  "summary": "[VERIFIED] Highlights selected landscape button and sets map preview frames to jenisLand.",
+  "javaImplementation": "screens/MapSelectScreen (landscape toggle)",
+  "status": "ported"
+ },
+ {
+  "name": "cekQua",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_96/DoAction.as",
+  "line": 1,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "jenisQua",
+   "option1..3"
+  ],
+  "constants": {},
+  "stateMutations": [
+   "option1..3 frames"
+  ],
+  "summary": "[VERIFIED] Highlights selected quality option (1 LOW, 2 MEDIUM, 3 BEST).",
+  "javaImplementation": "screens/OptionsScreen (quality row) (planned; quality setting cosmetic on Android)",
+  "status": "ported: Assets.applyQuality (INFERRED mapping: LOW = nearest filtering)"
+ },
+ {
+  "name": "cekEfek",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_96/DoAction.as",
+  "line": 19,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "adaEfek",
+   "option4",
+   "option5"
+  ],
+  "constants": {},
+  "stateMutations": [
+   "option4/5 frames"
+  ],
+  "summary": "[VERIFIED] Highlights effects on/off option.",
+  "javaImplementation": "screens/OptionsScreen (effects toggle)",
+  "status": "ported"
+ },
+ {
+  "name": "defaultMusic",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_96/DoAction.as",
+  "line": 32,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "pmusik0..6"
+  ],
+  "constants": {
+   "count": 7
+  },
+  "stateMutations": [
+   "pmusik0..6 frames reset to 1"
+  ],
+  "summary": "[VERIFIED] Resets the music-test radio buttons.",
+  "javaImplementation": "not needed (music test UI) ",
+  "status": "not needed (music test radios)"
+ },
+ {
+  "name": "submitOurScore",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction.as",
+  "line": 1,
+  "inputs": [
+   "playerName",
+   "playerScore"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "LoadVars",
+   "crazymonkeygames highscore server"
+  ],
+  "constants": {
+   "gameId": "292",
+   "gameVersion": "1.0",
+   "url": "http://scores.crazymonkeygames.com/hs/regscores.php"
+  },
+  "stateMutations": [
+   "_root.xtextInfo",
+   "_root.trans2.winfo",
+   "_root.win.winfo"
+  ],
+  "summary": "[VERIFIED] POSTs name/score/gameId with a random 200-digit key to the original highscore server; shows result text. Offline port: replace by local highscore storage (optional).",
+  "javaImplementation": "screens/ResultScreen local highscores (planned, optional)",
+  "status": "replaced: local top-10 save (Settings.addScore), no network"
+ },
+ {
+  "name": "cekQua (pause_mc)",
+  "file": "reverse_engineering/actionscript_deobf/scripts/DefineSprite_2269_pause_mc/frame_1/DoAction.as",
+  "line": 1,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "_root.jenisQua"
+  ],
+  "constants": {},
+  "stateMutations": [
+   "option frames"
+  ],
+  "summary": "[VERIFIED] Same as frame_96 cekQua inside the pause overlay.",
+  "javaImplementation": "screens/BattleScreen pause overlay",
+  "status": "ported: Assets.applyQuality (INFERRED mapping: LOW = nearest filtering)"
+ },
+ {
+  "name": "cekEfek (pause_mc)",
+  "file": "reverse_engineering/actionscript_deobf/scripts/DefineSprite_2269_pause_mc/frame_1/DoAction.as",
+  "line": 19,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "_root.adaEfek"
+  ],
+  "constants": {},
+  "stateMutations": [
+   "option frames"
+  ],
+  "summary": "[VERIFIED] Same as frame_96 cekEfek inside the pause overlay.",
+  "javaImplementation": "screens/BattleScreen pause overlay",
+  "status": "ported"
+ },
+ {
+  "name": "defaultMusic (pause_mc)",
+  "file": "reverse_engineering/actionscript_deobf/scripts/DefineSprite_2269_pause_mc/frame_1/DoAction.as",
+  "line": 32,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "pmusik0..6"
+  ],
+  "constants": {},
+  "stateMutations": [],
+  "summary": "[VERIFIED] Same as frame_96 defaultMusic.",
+  "javaImplementation": "not needed",
+  "status": "not needed (music test radios)"
+ },
+ {
+  "name": "mulaiSaja",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 1,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "winit",
+   "buatKotak",
+   "buatFrame",
+   "sai",
+   "kurangWaktu",
+   "theSpecialOne",
+   "judulSpecial",
+   "zharga"
+  ],
+  "constants": {
+   "sai interval ms": 2000,
+   "kurangWaktu interval ms": 1000,
+   "HUD frame y": 514,
+   "special position": "(10,10) or (650,10) for map 4",
+   "jenisLevel": {
+    "easy": 1,
+    "normal": 2,
+    "hard": 4,
+    "extreme": 8
+   },
+   "zharga": "61-entry price array"
+  },
+  "stateMutations": [
+   "zharga",
+   "frame",
+   "special",
+   "judulSpecial",
+   "kedelay",
+   "idSementara",
+   "idWaktu",
+   "idSementara2",
+   "jenisLevel",
+   "sudahNembak..gerak* flags reset"
+  ],
+  "summary": "[VERIFIED] Battle entry point: initialises state, builds map and HUD, starts timers (sai 2 s, kurangWaktu 1 s; demo: sai2) and sets jenisLevel. Calls many undefined engine leftovers (no-ops).",
+  "javaImplementation": "sim/Battle.start() + screens/BattleScreen",
+  "status": "ported"
+ },
+ {
+  "name": "sai",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 140,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "idSementara",
+   "special",
+   "kompAI",
+   "xpaused"
+  ],
+  "constants": {
+   "AI interval ms": 100
+  },
+  "stateMutations": [
+   "musuhSpecial=true",
+   "idAI",
+   "special visible (maen mode)"
+  ],
+  "summary": "[VERIFIED] One-shot 2 s start delay: enables enemy AI ticking (kompAI every 100 ms), shows special button, arms enemy special.",
+  "javaImplementation": "sim/Battle (startDelay 2 s then AiController enemy)",
+  "status": "ported"
+ },
+ {
+  "name": "sai2",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 155,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "idSementara2",
+   "kompAI2"
+  ],
+  "constants": {
+   "AI interval ms": 100
+  },
+  "stateMutations": [
+   "jagoanSpecial=true",
+   "idAI2"
+  ],
+  "summary": "[VERIFIED] Demo-mode analogue of sai: starts player-side AI kompAI2.",
+  "javaImplementation": "sim/AiController player side (demo)",
+  "status": "ported"
+ },
+ {
+  "name": "kurangWaktu",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 164,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "kedelay",
+   "awalDelay",
+   "pasukanKe",
+   "zuang",
+   "zuang2",
+   "frame",
+   "special",
+   "xlevel",
+   "jenisMaping",
+   "nextPage..nextPage4"
+  ],
+  "constants": {
+   "era bonuses": [
+    2500,
+    5000,
+    7500,
+    10000,
+    15000,
+    25000,
+    50000,
+    75000,
+    125000,
+    150000,
+    200000,
+    500000,
+    750000,
+    1000000
+   ],
+   "difficulty multiplier (player/enemy)": {
+    "easy": [
+     1.25,
+     0.75
+    ],
+    "normal": [
+     1,
+     1
+    ],
+    "hard": [
+     1,
+     1
+    ],
+    "extreme": [
+     0.75,
+     1.25
+    ]
+   },
+   "map multiplier": {
+    "3,5,6": 1.5,
+    "4": 2,
+    "1,2": 1
+   },
+   "last era": 14
+  },
+  "stateMutations": [
+   "kedelay",
+   "zuang",
+   "zuang2",
+   "pasukanKe",
+   "buatTower",
+   "buatTower2",
+   "musuhSpecial",
+   "jagoanSpecial",
+   "HUD button visibility",
+   "idWaktu (not restarted after era 13->14)"
+  ],
+  "summary": "[VERIFIED] 1 s timer. At kedelay<=0: add era bonus to both sides, multiply WHOLE balances by difficulty and map factors, ceil, unlock next tier, re-arm AI tower flags and specials, advance era. Timer stops after era 14. HUD text NEW: n / NO MORE NEW.",
+  "javaImplementation": "sim/Battle.secondTick",
+  "status": "ported"
+ },
+ {
+  "name": "nextPage4",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 625,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "pasukanKe",
+   "zharga",
+   "frame"
+  ],
+  "constants": {
+   "page": 5,
+   "ids shown": "49..60 limited to 4*(pasukanKe+1)"
+  },
+  "stateMutations": [
+   "frame page",
+   "box<N>_btn visibility",
+   "harga<N> labels",
+   "prev/next handlers",
+   "box<N>_btn.onRelease/onRollOver handlers"
+  ],
+  "summary": "[VERIFIED] HUD page 5: shows unlocked tier buttons, sets tooltips and training/tower click handlers (training: cap 50, money check, munculChara; tower: zbuatTower). Prev returns to previous page.",
+  "javaImplementation": "screens/BattleScreen HUD paging",
+  "status": "ported"
+ },
+ {
+  "name": "nextPage3",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 963,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "pasukanKe",
+   "zharga",
+   "frame"
+  ],
+  "constants": {
+   "page": 4,
+   "ids shown": "37..48 limited to 4*(pasukanKe+1)"
+  },
+  "stateMutations": [
+   "frame page",
+   "box<N>_btn visibility",
+   "harga<N> labels",
+   "prev/next handlers",
+   "box<N>_btn.onRelease/onRollOver handlers"
+  ],
+  "summary": "[VERIFIED] HUD page 4: shows unlocked tier buttons, sets tooltips and training/tower click handlers (training: cap 50, money check, munculChara; tower: zbuatTower). Prev returns to previous page.",
+  "javaImplementation": "screens/BattleScreen HUD paging",
+  "status": "ported"
+ },
+ {
+  "name": "nextPage2",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 1312,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "pasukanKe",
+   "zharga",
+   "frame"
+  ],
+  "constants": {
+   "page": 3,
+   "ids shown": "25..36 limited to 4*(pasukanKe+1)"
+  },
+  "stateMutations": [
+   "frame page",
+   "box<N>_btn visibility",
+   "harga<N> labels",
+   "prev/next handlers",
+   "box<N>_btn.onRelease/onRollOver handlers"
+  ],
+  "summary": "[VERIFIED] HUD page 3: shows unlocked tier buttons, sets tooltips and training/tower click handlers (training: cap 50, money check, munculChara; tower: zbuatTower). Prev returns to previous page.",
+  "javaImplementation": "screens/BattleScreen HUD paging",
+  "status": "ported"
+ },
+ {
+  "name": "nextPage",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 1668,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "pasukanKe",
+   "zharga",
+   "frame"
+  ],
+  "constants": {
+   "page": 2,
+   "ids shown": "13..24 limited to 4*(pasukanKe+1)"
+  },
+  "stateMutations": [
+   "frame page",
+   "box<N>_btn visibility",
+   "harga<N> labels",
+   "prev/next handlers",
+   "box<N>_btn.onRelease/onRollOver handlers"
+  ],
+  "summary": "[VERIFIED] HUD page 2: shows unlocked tier buttons, sets tooltips and training/tower click handlers (training: cap 50, money check, munculChara; tower: zbuatTower). Prev returns to previous page.",
+  "javaImplementation": "screens/BattleScreen HUD paging",
+  "status": "ported"
+ },
+ {
+  "name": "buatFrame",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 2024,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "pasukanKe",
+   "zharga",
+   "frame"
+  ],
+  "constants": {
+   "tooltip text": "LIVE/SPEED/RANGE/DAMAGE strings (page 1)"
+  },
+  "stateMutations": [
+   "frame page 1",
+   "button visibility",
+   "tooltips"
+  ],
+  "summary": "[VERIFIED] Builds HUD page 1 (ids 1-12) and tooltips/handlers.",
+  "javaImplementation": "screens/BattleScreen HUD",
+  "status": "ported"
+ },
+ {
+  "name": "zbuatTower",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 2349,
+  "inputs": [
+   "qindi (tower id 4..60)"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "zharga",
+   "zuang",
+   "mapping",
+   "balikTower",
+   "klik",
+   "backBangun",
+   "enterTower",
+   "ubahDalam"
+  ],
+  "constants": {
+   "ghost scale %": 120,
+   "placed scale %": 200,
+   "ghost depth": 990000,
+   "tower offset": "(cell.x+50, cell.y)",
+   "ranges/cooldowns": "120..300 / 30..15 (see TOWER_DATABASE.md)"
+  },
+  "stateMutations": [
+   "tower_mc",
+   "rumput_mc handlers",
+   "pohon_mc clip replaced by tower",
+   "zuang -= price (at placement)",
+   "frame.select message"
+  ],
+  "summary": "[VERIFIED] Tower pick/placement: toggle ghost, money check at pick (CAN'T BUILD. NOT ENOUGH MONEY), highlight mapping==4 slots holding trees or a different tower, on click replace object clip with tower (jarak/awal/delay table), pay price, message <NAME> TOWER ADDED.",
+  "javaImplementation": "sim/Battle.buildPlayerTower + screens/BattleScreen slot highlight",
+  "status": "ported"
+ },
+ {
+  "name": "balikTower",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 2661,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "mapping",
+   "rumput_mc",
+   "pohon_mc"
+  ],
+  "constants": {},
+  "stateMutations": [
+   "tile frames reset to 1",
+   "slot handlers deleted",
+   "tree/tower visibility restored"
+  ],
+  "summary": "[VERIFIED] Cancels tower selection: restores all tile frames and object visibility.",
+  "javaImplementation": "screens/BattleScreen (cancel placement)",
+  "status": "ported"
+ },
+ {
+  "name": "enterTower",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 2695,
+  "inputs": [
+   "this = player tower clip"
+  ],
+  "outputs": [
+   "projectile"
+  ],
+  "dependencies": [
+   "musuhKe",
+   "ygSerang1",
+   "arrayMusuh",
+   "enterPanah",
+   "backAir..backBomb2"
+  ],
+  "constants": {
+   "shot table": "ids 4..60: speed 6,4,4,12,8,16,12,14,20,25,28,20,20,20,20 ; damage 4,8,12,16,20,24,28,32,36,60,64,68,80,90,100",
+   "projectile scale %": 20,
+   "speed multiplier": 1.0
+  },
+  "stateMutations": [
+   "this.awal",
+   "panahKe",
+   "new projectile clip (jenisPasukan=tower)"
+  ],
+  "summary": "[VERIFIED] Per-frame tower AI: awal++; target = musuhKe[ygSerang1] if in range else a random arrayMusuh entry; fire when dist<=jarak and awal>=delay; no area damage; towers hit all domains.",
+  "javaImplementation": "sim/Battle.updateTower",
+  "status": "ported"
+ },
+ {
+  "name": "ambilDekat1",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 2879,
+  "inputs": [
+   "qindi"
+  ],
+  "outputs": [
+   "temenKe1"
+  ],
+  "dependencies": [],
+  "constants": {},
+  "stateMutations": [
+   "temenKe1"
+  ],
+  "summary": "[VERIFIED] Unused helper (nearest enemy search with a buggy swap). Never called.",
+  "javaImplementation": "not ported",
+  "status": "dead code in original (never called)"
+ },
+ {
+  "name": "ambilDekat2",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 2922,
+  "inputs": [
+   "qindi"
+  ],
+  "outputs": [
+   "temenKe2"
+  ],
+  "dependencies": [],
+  "constants": {},
+  "stateMutations": [
+   "temenKe2"
+  ],
+  "summary": "[VERIFIED] Unused helper (nearest player unit search). Never called.",
+  "javaImplementation": "not ported",
+  "status": "dead code in original (never called)"
+ },
+ {
+  "name": "enterTower2",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 2965,
+  "inputs": [
+   "this = enemy tower clip"
+  ],
+  "outputs": [
+   "projectile"
+  ],
+  "dependencies": [
+   "jagoanKe",
+   "ygSerang2",
+   "arrayJagoan",
+   "enterPanah2",
+   "xlevel"
+  ],
+  "constants": {
+   "damage multiplier": {
+    "easy": 0.6,
+    "normal": 1,
+    "hard": 1.4,
+    "extreme": 1.8
+   },
+   "shot table": "same as enterTower"
+  },
+  "stateMutations": [
+   "this.awal",
+   "panahKe"
+  ],
+  "summary": "[VERIFIED] Mirror of enterTower for enemy towers; projectile damage multiplied by difficulty factor; projectile handler enterPanah2.",
+  "javaImplementation": "sim/Battle.updateTower (side=enemy)",
+  "status": "ported"
+ },
+ {
+  "name": "kompAI",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 3165,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "xlevel",
+   "jmlPasukan1",
+   "musuhSpecial",
+   "theSpecialTwo",
+   "xjmlPasukan2",
+   "pasukanKe",
+   "zuang2",
+   "zharga",
+   "qbuatTower",
+   "munculMusuh",
+   "buatTower",
+   "kedelay"
+  ],
+  "constants": {
+   "tick ms": 100,
+   "unit cap": 50,
+   "tables": "see ENEMY_AI.md section 3",
+   "hard/extreme special trigger": "jmlPasukan1 > 25 + random(10)",
+   "extreme extra trigger": "kedelay <= 5 + random(10)"
+  },
+  "stateMutations": [
+   "zuang2",
+   "buatTower",
+   "musuhSpecial",
+   "enemy units (via munculMusuh)",
+   "towers (via qbuatTower)"
+  ],
+  "summary": "[VERIFIED] Enemy AI tick every 100 ms: special triggers (outside pause guard), then if under 50 units per era: build era tower once, roll a unit from the era table, buy if affordable else fallback list. Quirk: eras 11-14 check zharga[33] but spawn unit 34.",
+  "javaImplementation": "sim/AiController.tick(enemy)",
+  "status": "ported"
+ },
+ {
+  "name": "qbuatTower",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 4797,
+  "inputs": [
+   "qindi"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "mapping==6",
+   "zuang2",
+   "zharga",
+   "enterTower2"
+  ],
+  "constants": {
+   "offset": "(pohon.x,pohon.y) ; water tower +40,+40",
+   "scale %": 200
+  },
+  "stateMutations": [
+   "zuang2",
+   "tower clips on all mapping==6 slots (replacing existing)"
+  ],
+  "summary": "[VERIFIED] Builds/replaces tower qindi on every enemy slot where money suffices, paying per slot.",
+  "javaImplementation": "sim/Battle.buildEnemyTowers",
+  "status": "ported"
+ },
+ {
+  "name": "kompAI2",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 4987,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "xjmlPasukan1",
+   "pasukanKe",
+   "zuang",
+   "zharga",
+   "qbuatTower22",
+   "munculChara",
+   "buatTower2"
+  ],
+  "constants": {
+   "tick ms": 100,
+   "unit cap": 50
+  },
+  "stateMutations": [
+   "zuang",
+   "buatTower2",
+   "player units",
+   "player-side towers"
+  ],
+  "summary": "[VERIFIED] Exact mirror of kompAI for the player side in demo mode (no special trigger block; same 33/34 quirk).",
+  "javaImplementation": "sim/AiController.tick(player) demo",
+  "status": "ported"
+ },
+ {
+  "name": "qbuatTower22",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 6596,
+  "inputs": [
+   "qindi"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "mapping==4",
+   "zuang",
+   "zharga",
+   "enterTower"
+  ],
+  "constants": {
+   "offset": "same as qbuatTower"
+  },
+  "stateMutations": [
+   "zuang",
+   "frame.uang",
+   "tower clips on mapping==4 slots"
+  ],
+  "summary": "[VERIFIED] Demo-mode player-side tower builder (mirror of qbuatTower on mapping==4 slots).",
+  "javaImplementation": "sim/Battle.buildEnemyTowers(side=player)",
+  "status": "ported"
+ },
+ {
+  "name": "winit",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 6787,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "jenisMaping",
+   "delaytime",
+   "xlevel"
+  ],
+  "constants": {
+   "grid": "19x19",
+   "castle HP": 20000,
+   "speedPeluru": 15,
+   "start money": {
+    "1,2": 2500,
+    "3,5,6": 3000,
+    "4": 4000
+   },
+   "depth bases": {
+    "serpihKe": 110000,
+    "panahKe": 120000,
+    "darahKe": 130000,
+    "meledakKe": 190000,
+    "asapKe": 200000,
+    "darahAwal2": 424,
+    "batasDarah2": 824
+   }
+  },
+  "stateMutations": [
+   "all battle globals",
+   "mapping[][]",
+   "zuang",
+   "zuang2",
+   "istana1",
+   "istana2"
+  ],
+  "summary": "[VERIFIED] Resets all battle state and loads the selected 19x19 mapping grid.",
+  "javaImplementation": "sim/Battle.initMap + data/maps.json",
+  "status": "ported"
+ },
+ {
+  "name": "buatKotak",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 6924,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "mapping",
+   "jenisLand",
+   "posMunculJ/I",
+   "namaIstana1",
+   "namaIstana2"
+  ],
+  "constants": {
+   "tile scale %": 165,
+   "object scale %": 145,
+   "screen x": "350+50*(col-row)",
+   "screen y": "-200+25*(col+row)",
+   "object offset": "(+10,-55); castle 10: (0,+40)"
+  },
+  "stateMutations": [
+   "mapping codes normalised (7,15->0; 5,8->1; markers->0)",
+   "posMunculJ/I[1..8]",
+   "tile/object clips",
+   "dalam1/dalam2 depths"
+  ],
+  "summary": "[VERIFIED] Creates floor tiles and objects, records spawn/goal markers and castle clips, normalises the mapping codes.",
+  "javaImplementation": "sim/Battle.initMap + render",
+  "status": "ported"
+ },
+ {
+  "name": "munculChara",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 7132,
+  "inputs": [
+   "zjenis (unit id)"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "posMunculJ/I[1,3,5]",
+   "jagoanKe",
+   "arrayJagoan",
+   "enterChara2"
+  ],
+  "constants": {
+   "stats": "see UNIT_DATABASE.md",
+   "scale %": 65,
+   "speedBar": 24,
+   "akhirBar": 300,
+   "spawn jitter": "ground random(41)+10, naval +30, air -10"
+  },
+  "stateMutations": [
+   "pasKe",
+   "pasKe2",
+   "jagoanKe",
+   "barJagoan",
+   "arrayJagoan",
+   "xjmlPasukan1",
+   "new unit clip"
+  ],
+  "summary": "[VERIFIED] Creates a player unit (queued): symbol per id, stat block, spawn tile by domain; added to arrays at queue time.",
+  "javaImplementation": "sim/Battle.spawnUnit(side=player)",
+  "status": "ported"
+ },
+ {
+  "name": "enterChara2",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 7647,
+  "inputs": [
+   "this = queued player unit"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "barJagoan",
+   "currentBar1"
+  ],
+  "constants": {
+   "speedBar": 24,
+   "akhirBar": 300
+  },
+  "stateMutations": [
+   "awalBar",
+   "jmlPasukan1",
+   "currentBar1",
+   "masihHidup",
+   "onEnterFrame=enterChara"
+  ],
+  "summary": "[VERIFIED] FIFO training progress: only the queue head advances; when full the unit becomes active.",
+  "javaImplementation": "sim/Battle.updateSpawnQueue",
+  "status": "ported"
+ },
+ {
+  "name": "enterChara3",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 7668,
+  "inputs": [
+   "this = queued enemy unit"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "barMusuh",
+   "currentBar2"
+  ],
+  "constants": {
+   "speedBar": "20/24/28/32 by difficulty"
+  },
+  "stateMutations": [
+   "awalBar",
+   "jmlPasukan2",
+   "currentBar2",
+   "masihHidup",
+   "onEnterFrame=enterChara"
+  ],
+  "summary": "[VERIFIED] Enemy analogue of enterChara2.",
+  "javaImplementation": "sim/Battle.updateSpawnQueue",
+  "status": "ported"
+ },
+ {
+  "name": "munculMusuh",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 7689,
+  "inputs": [
+   "zjenis"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "posMunculJ/I[2,4,6]",
+   "musuhKe",
+   "arrayMusuh",
+   "xlevel",
+   "enterChara3"
+  ],
+  "constants": {
+   "hp multiplier": {
+    "easy": 0.6,
+    "normal": 1,
+    "hard": 1.4,
+    "extreme": 1.8
+   },
+   "speedBar": {
+    "easy": 20,
+    "normal": 24,
+    "hard": 28,
+    "extreme": 32
+   }
+  },
+  "stateMutations": [
+   "pasKe",
+   "pasKe2",
+   "musuhKe",
+   "barMusuh",
+   "arrayMusuh",
+   "xjmlPasukan2",
+   "new unit clip"
+  ],
+  "summary": "[VERIFIED] Creates an enemy unit (queued); stat block identical to munculChara except HP and training speed scaled by difficulty.",
+  "javaImplementation": "sim/Battle.spawnUnit(side=enemy)",
+  "status": "ported"
+ },
+ {
+  "name": "enterAsap",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 8233,
+  "inputs": [
+   "this = smoke clip"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "xpaused"
+  ],
+  "constants": {
+   "alpha decay": "random(4)+1 per frame",
+   "drift": "+-0.5 px x, y -= speed/1.5"
+  },
+  "stateMutations": [
+   "clip position/alpha",
+   "removes itself at alpha<=0"
+  ],
+  "summary": "[VERIFIED] Cosmetic smoke particle behaviour.",
+  "javaImplementation": "sim/Effects.smoke (planned, cosmetic)",
+  "status": "ported"
+ },
+ {
+  "name": "enterSerpih",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 8254,
+  "inputs": [
+   "this = debris clip"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "xpaused"
+  ],
+  "constants": {
+   "rotation per frame": 5,
+   "gravity": "speed-- per frame, removed at speed<=-10"
+  },
+  "stateMutations": [
+   "clip position/rotation"
+  ],
+  "summary": "[VERIFIED] Cosmetic debris particle.",
+  "javaImplementation": "sim/Effects.debris (planned, cosmetic)",
+  "status": "ported"
+ },
+ {
+  "name": "enterPanah",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 8275,
+  "inputs": [
+   "this = projectile (player/player tower/player special)"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "xtujuX/Y",
+   "speedPeluru",
+   "enterChara..",
+   "zharga",
+   "arrayMusuh",
+   "istana1",
+   "theSpecialTwo",
+   "sudahSelesai (via castle sprite)"
+  ],
+  "constants": {
+   "speedPeluru": 15,
+   "angle constant": "57.29577951308232 (rad->deg), 0.017453 (deg->rad)",
+   "castle HP": 20000,
+   "kill reward": {
+    "unit shot": 0.8,
+    "tower/special shot": 1.5
+   },
+   "score": "castle: ceil(damage*jenisLevel); unit: ceil(victim.jenisSen*jenisLevel)"
+  },
+  "stateMutations": [
+   "projectile position",
+   "istana1",
+   "zuang",
+   "xscore",
+   "target.nyawa",
+   "arrayMusuh",
+   "ygSerang1",
+   "jmlPasukan2",
+   "xjmlPasukan2",
+   "musuhSpecial",
+   "xselesai",
+   "castle clip frame"
+  ],
+  "summary": "[VERIFIED] Straight flight to a fixed aim point at speed px/frame (meteor accelerates +0.5/frame, grenade spins); on dist<=15: castle shot (damage, money floor(damage), score, enemy-special trigger, castle frame floor(10*hp/20000), destruction -> clip frame 15) or single-target unit hit (damage, score, kill reward, array removal, death clip); effects cosmetic.",
+  "javaImplementation": "sim/Battle.updateProjectile (player side) + sim/Effects",
+  "status": "ported"
+ },
+ {
+  "name": "enterPanah2",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 9258,
+  "inputs": [
+   "this = projectile (enemy/enemy tower/enemy special)"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "xtujuX/Y",
+   "speedPeluru",
+   "xlevel",
+   "istana2",
+   "arrayJagoan",
+   "theSpecialOne (demo)"
+  ],
+  "constants": {
+   "speedPeluru": 15,
+   "kill reward (unit)": {
+    "easy": 1,
+    "normal": 0.8,
+    "hard": 1,
+    "extreme": 1
+   },
+   "kill reward (tower)": {
+    "easy": 1,
+    "normal": 1.5,
+    "hard": 2,
+    "extreme": 2.5
+   },
+   "score": "none for enemy shots"
+  },
+  "stateMutations": [
+   "projectile position",
+   "istana2",
+   "zuang2",
+   "target.nyawa",
+   "arrayJagoan",
+   "ygSerang2",
+   "jmlPasukan1",
+   "xjmlPasukan1",
+   "jagoanSpecial",
+   "xselesai",
+   "castle clip frame"
+  ],
+  "summary": "[VERIFIED] Mirror of enterPanah for enemy shots (castle money floor(damage) to zuang2, difficulty-based kill rewards, no score, demo-mode special trigger).",
+  "javaImplementation": "sim/Battle.updateProjectile (enemy side)",
+  "status": "ported"
+ },
+ {
+  "name": "sudahSelesai",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 10260,
+  "inputs": [
+   "indi (\"menang\"|\"kalah\")"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "clearSemua",
+   "jenisMaen"
+  ],
+  "constants": {
+   "target frames": {
+    "demo win": 98,
+    "demo lose": 99,
+    "play win": 100,
+    "play lose": 101
+   }
+  },
+  "stateMutations": [
+   "all battle clips removed",
+   "root frame changed"
+  ],
+  "summary": "[VERIFIED] End of battle: cleanup then jump to result frame. Called from castle sprite frame 65 (istana2_mc -> \"menang\", istana1_mc -> \"kalah\").",
+  "javaImplementation": "sim/Battle.finish + screens/ResultScreen",
+  "status": "ported"
+ },
+ {
+  "name": "enterChara",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 10286,
+  "inputs": [
+   "this = active unit clip"
+  ],
+  "outputs": [
+   "projectile",
+   "movement"
+  ],
+  "dependencies": [
+   "mapping",
+   "posMunculJ/I",
+   "arrayMusuh/arrayJagoan",
+   "musuhKe/jagoanKe",
+   "ygSerang1/2",
+   "istana1",
+   "istana2",
+   "namaBaru2",
+   "back* sounds"
+  ],
+  "constants": {
+   "step": "x +/-2*espeed, y +/-1*espeed per frame",
+   "shot speed multiplier": 0.75,
+   "shot table": "UNIT_DATABASE.md section 2",
+   "aim jitter": "target.y + random(31); angle jitter +-10 deg (visual)"
+  },
+  "stateMutations": [
+   "this._x/_y",
+   "posJ/posI",
+   "awal",
+   "finish",
+   "gerak* flags",
+   "xJarak",
+   "panahKe",
+   "swapDepths"
+  ],
+  "summary": "[VERIFIED] Per-frame unit AI: random target each frame (50% oldest-index, 50% random living enemy), shoot when in range and cooldown ready, otherwise move one tile step along the monotone staircase path; finish flag at goal markers makes the unit shoot the castle. Quirk: player branch has `this.finish == true;` no-op at line 10294.",
+  "javaImplementation": "sim/Battle.updateUnit",
+  "status": "ported"
+ },
+ {
+  "name": "theSpecialOne",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 11379,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "arrayMusuh",
+   "jmlPasukan2",
+   "pasukanKe",
+   "enterPanah",
+   "judulSpecial"
+  ],
+  "constants": {
+   "probability": "6/xrand, xrand=6,7,8,9,10 for jmlPasukan2 <=5,15,25,35,more",
+   "shots per picked unit": "2 or 3",
+   "damage multiplier": 2.5,
+   "speed multiplier": 0.75,
+   "damage table": [
+    1.5,
+    3,
+    5,
+    10,
+    15,
+    20,
+    25,
+    35,
+    50,
+    65,
+    80,
+    100,
+    125,
+    150,
+    200
+   ],
+   "speed table": [
+    10,
+    12,
+    20,
+    15,
+    12,
+    10,
+    15,
+    10,
+    15,
+    25,
+    25,
+    25,
+    25,
+    20,
+    10
+   ]
+  },
+  "stateMutations": [
+   "projectiles (jenisPasukan=tower)",
+   "special button disabled (maen)"
+  ],
+  "summary": "[VERIFIED] Player special weapon (index = pasukanKe+1): each enemy unit hit with probability by army size, 2-3 single-target projectiles with damage x2.5; sky-fired or from castle depending on weapon.",
+  "javaImplementation": "sim/Battle.fireSpecial(player)",
+  "status": "ported"
+ },
+ {
+  "name": "theSpecialTwo",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 11617,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "arrayJagoan",
+   "jmlPasukan1",
+   "pasukanKe",
+   "xlevel",
+   "enterPanah2"
+  ],
+  "constants": {
+   "damage multiplier": "x2.5 and x0.6/1/1.4/1.8 by difficulty",
+   "speed multiplier": 0.75
+  },
+  "stateMutations": [
+   "projectiles (jenisPasukan=tower)"
+  ],
+  "summary": "[VERIFIED] Enemy special weapon: mirror of theSpecialOne against player units with difficulty-scaled damage.",
+  "javaImplementation": "sim/Battle.fireSpecial(enemy)",
+  "status": "ported"
+ },
+ {
+  "name": "cekPause",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 11864,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "xpaused",
+   "pause_mc",
+   "frame"
+  ],
+  "constants": {
+   "keys": "Space 32, P 80"
+  },
+  "stateMutations": [
+   "xpaused",
+   "buttons enabled",
+   "pause_mc"
+  ],
+  "summary": "[VERIFIED] Toggles pause: overlay, disable HUD buttons, stop unit walk animations, remember special enabled state.",
+  "javaImplementation": "screens/BattleScreen.pause",
+  "status": "ported"
+ },
+ {
+  "name": "clearSemua",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 11912,
+  "inputs": [],
+  "outputs": [],
+  "dependencies": [
+   "all battle pools"
+  ],
+  "constants": {},
+  "stateMutations": [
+   "all intervals cleared",
+   "all tile/unit/projectile/effect/HUD clips removed",
+   "key handler removed"
+  ],
+  "summary": "[VERIFIED] Battle cleanup used by sudahSelesai and Q-quit.",
+  "javaImplementation": "Battle.dispose",
+  "status": "ported"
+ },
+ {
+  "name": "ubahDalam",
+  "file": "reverse_engineering/actionscript_deobf/scripts/frame_97/DoAction_2.as",
+  "line": 12052,
+  "inputs": [
+   "j (name of row var)",
+   "i (name of col var)",
+   "dalam (name of output var)"
+  ],
+  "outputs": [
+   "_root[dalam] = \"jjii\" 4-digit string"
+  ],
+  "dependencies": [],
+  "constants": {},
+  "stateMutations": [
+   "_root[dalam]"
+  ],
+  "summary": "[VERIFIED] Builds the 4-digit cell suffix \"RRCC\" (row 2 digits + column 2 digits) used in rumput_mc/pohon_mc instance names.",
+  "javaImplementation": "Java: grid index (row,col); no string needed",
+  "status": "not needed: grid index (row, col) used directly"
+ }
+]

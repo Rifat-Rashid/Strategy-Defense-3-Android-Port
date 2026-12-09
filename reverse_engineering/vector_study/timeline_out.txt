@@ -1,0 +1,18 @@
+per category over closure of sprites (counted per job, so shared sprites double counted)
+box       sprites=  86 frames=   86 placeNew=  136 moveOnly=    0 (   0% transform-only ops) frames w/ unchanged display list=   0 distinctDL=86
+btn       sprites=  14 frames=   14 placeNew=  168 moveOnly=    0 (   0% transform-only ops) frames w/ unchanged display list=   0 distinctDL=14
+c         sprites=   8 frames=  136 placeNew=  167 moveOnly=    1 (   1% transform-only ops) frames w/ unchanged display list=  55 distinctDL=81
+castlebar sprites=   6 frames=    6 placeNew=    8 moveOnly=    0 (   0% transform-only ops) frames w/ unchanged display list=   0 distinctDL=6
+d         sprites=  64 frames= 1106 placeNew=   72 moveOnly=  642 (  90% transform-only ops) frames w/ unchanged display list=1018 distinctDL=84
+e         sprites=  47 frames=  541 placeNew=  164 moveOnly=  338 (  67% transform-only ops) frames w/ unchanged display list= 409 distinctDL=129
+hud       sprites= 162 frames=  186 placeNew=  576 moveOnly=    0 (   0% transform-only ops) frames w/ unchanged display list=   8 distinctDL=178
+muncul    sprites=   6 frames=    6 placeNew=    8 moveOnly=    0 (   0% transform-only ops) frames w/ unchanged display list=   0 distinctDL=6
+o         sprites=   6 frames=    6 placeNew=    6 moveOnly=    0 (   0% transform-only ops) frames w/ unchanged display list=   0 distinctDL=6
+p         sprites=  34 frames=  124 placeNew=   78 moveOnly=   85 (  52% transform-only ops) frames w/ unchanged display list=  73 distinctDL=51
+pause     sprites=   6 frames=    7 placeNew=   38 moveOnly=    0 (   0% transform-only ops) frames w/ unchanged display list=   0 distinctDL=7
+special   sprites=   7 frames=   37 placeNew=  146 moveOnly=    0 (   0% transform-only ops) frames w/ unchanged display list=   0 distinctDL=37
+t         sprites=  21 frames=   69 placeNew=   64 moveOnly=    7 (  10% transform-only ops) frames w/ unchanged display list=  20 distinctDL=42
+title     sprites=   2 frames=    2 placeNew=    2 moveOnly=    0 (   0% transform-only ops) frames w/ unchanged display list=   0 distinctDL=2
+u         sprites= 304 frames= 1212 placeNew=  646 moveOnly=  106 (  14% transform-only ops) frames w/ unchanged display list= 696 distinctDL=516
+ui        sprites=   7 frames=    8 placeNew=   22 moveOnly=    0 (   0% transform-only ops) frames w/ unchanged display list=   0 distinctDL=8
+w         sprites=  23 frames=   23 placeNew=   23 moveOnly=    0 (   0% transform-only ops) frames w/ unchanged display list=   0 distinctDL=23

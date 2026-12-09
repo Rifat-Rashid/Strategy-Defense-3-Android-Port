@@ -1,0 +1,26 @@
+p_panah_mc ; panah_mc ; 1 ; anim 1
+p_panah2_mc ; panah2_mc ; 1 ; anim 1
+p_panah3_mc ; panah3_mc ; 1 ; anim 1
+p_meteor_mc ; meteor_mc ; 1 ; anim 1
+p_listrik_mc ; listrik_mc ; 1 ; anim 1
+p_pedang_mc ; pedang_mc ; 1 ; frame 1 0
+p_pedang_mc2 ; pedang_mc2 ; 1 ; frame 1 0
+p_pedang_mc3 ; pedang_mc3 ; 1 ; frame 1 0
+p_gun_mc ; gun_mc ; 1 ; frame 1 0
+p_gun2_mc ; gun2_mc ; 1 ; frame 1 0
+p_bomb_mc ; bomb_mc ; 1 ; frame 1 0
+p_granat_mc ; granat_mc ; 1 ; frame 1 0
+p_granat2_mc ; granat2_mc ; 1 ; frame 1 0
+p_canon_mc ; canon_mc ; 1 ; frame 1 0
+p_batu_mc ; batu_mc ; 1 ; frame 1 0
+p_misil_mc ; misil_mc ; 1 ; frame 1 0
+p_laser_mc ; laser_mc ; 1 ; frame 1 0
+p_ion_mc ; ion_mc ; 1 ; frame 1 0
+p_ion2_mc ; ion2_mc ; 1 ; frame 1 0
+p_sonic_mc ; sonic_mc ; 1 ; frame 1 0
+p_atom_mc ; atom_mc ; 1 ; frame 1 0
+p_tesla_mc ; tesla_mc ; 1 ; frame 1 0
+p_dinamit_mc ; dinamit_mc ; 1 ; frame 1 0
+p_water_mc ; water_mc ; 1 ; frame 1 0
+p_api_mc ; api_mc ; 1 ; frame 1 0
+p_es_mc ; es_mc ; 1 ; frames 1 10

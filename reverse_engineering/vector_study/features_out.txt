@@ -1,0 +1,16 @@
+shapes 1199 sprites 639 bitmaps 147 exports 307
+Counter({'DefineShapeTag': 543, 'DefineShape3Tag': 474, 'DefineShape2Tag': 182})
+total edges 1004812 curved 147679
+fill style types Counter({'0x0': 14371, '0x41': 715, '0x10': 275, '0x12': 55, '0x40': 14})
+gradient kinds Counter({('0x10', '0', '0', False): 275, ('0x12', '0', '0', False): 55})
+shapes w bitmap fills 219
+shapes w gradient 179
+line styles Counter({'>1px': 168, '<=1px': 151}) shapes with lines 258
+shapes with translucent solid fill 465
+placements 6901 with ct 1535 with RGB add terms 61 clipDepth 34 ratio 751 filters 0 blend 0
+sprites using clipDepth 12
+top cts [((128, 128, 128, 256, 0, 0, 0, 0), 153), ((256, 256, 256, 0, 0, 0, 0, 0), 148), ((0, 0, 0, 256, 0, 0, 0, 0), 105), ((256, 256, 256, 64, 0, 0, 0, 0), 52), ((256, 256, 256, 51, 0, 0, 0, 0), 51), ((256, 256, 256, 28, 0, 0, 0, 0), 38), ((256, 256, 256, 114, 0, 0, 0, 0), 35), ((256, 256, 256, 128, 0, 0, 0, 0), 32)]
+alpha-only cts (mult only) 1113
+unique geometry 978 of 1199 dup shapes 221
+geo groups >1 members 93 with differing fills 48
+scale9 etc N/A; others {'SoundStreamHead2Tag': 639, 'UnknownTag': 168, 'StartSoundTag': 4}

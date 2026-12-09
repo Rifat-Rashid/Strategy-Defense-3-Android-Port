@@ -1,0 +1,6 @@
+o_pohon3_mc ; pohon3_mc ; 2.9 ; frame 1 0
+o_pohon4_mc ; pohon4_mc ; 2.9 ; frame 1 0
+o_batu3_mc ; batu3_mc ; 2.9 ; frame 1 0
+o_batu4_mc ; batu4_mc ; 2.9 ; frame 1 0
+o_es3_mc ; es3_mc ; 2.9 ; frame 1 0
+o_es5_mc ; es5_mc ; 2.9 ; frame 1 0

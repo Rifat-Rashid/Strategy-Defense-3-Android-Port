@@ -1,0 +1,7 @@
+files 12 orig 2750636
+jpg_q70 1519477 meanPSNR 40.4 minPSNR 34.1
+webp_q80 972056 meanPSNR 42.7 minPSNR 37.5
+webp_q70 785564 meanPSNR 41.1 minPSNR 35.8
+webp_q60 715774 meanPSNR 40.3 minPSNR 34.8
+webp_q75_s0.75 565322 meanPSNR 36.5 minPSNR 30.9
+webp_q75_s0.5556 388600 meanPSNR 34.1 minPSNR 28.6

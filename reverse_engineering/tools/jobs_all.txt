@@ -1,0 +1,294 @@
+# units (zoom 1.3 = 65% in-game x2)
+u_archer_mc_1 ; archer_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_archer_mc_2 ; archer_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_sword_mc_1 ; sword_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_sword_mc_2 ; sword_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_sword_mc2_1 ; sword_mc2 ; 1.3 ; anim 1 ; hidename=muncul
+u_sword_mc2_2 ; sword_mc2 ; 1.3 ; anim 2 ; hidename=muncul
+u_sword_mc3_1 ; sword_mc3 ; 1.3 ; anim 1 ; hidename=muncul
+u_sword_mc3_2 ; sword_mc3 ; 1.3 ; anim 2 ; hidename=muncul
+u_horse_mc_1 ; horse_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_horse_mc_2 ; horse_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_rifle_mc_1 ; rifle_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_rifle_mc_2 ; rifle_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_bomberman_mc_1 ; bomberman_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_bomberman_mc_2 ; bomberman_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_bomberman_mc2_1 ; bomberman_mc2 ; 1.3 ; anim 1 ; hidename=muncul
+u_bomberman_mc2_2 ; bomberman_mc2 ; 1.3 ; anim 2 ; hidename=muncul
+u_bomberman_mc3_1 ; bomberman_mc3 ; 1.3 ; anim 1 ; hidename=muncul
+u_bomberman_mc3_2 ; bomberman_mc3 ; 1.3 ; anim 2 ; hidename=muncul
+u_motor_mc_1 ; motor_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_motor_mc_2 ; motor_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_jip_mc_1 ; jip_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_jip_mc_2 ; jip_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_truk_mc_1 ; truk_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_truk_mc_2 ; truk_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_tank_mc_1 ; tank_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_tank_mc_2 ; tank_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_ship_mc_1 ; ship_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_ship_mc_2 ; ship_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_destroyer_mc_1 ; destroyer_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_destroyer_mc_2 ; destroyer_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_selam_mc_1 ; selam_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_selam_mc_2 ; selam_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_heli_mc_1 ; heli_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_heli_mc_2 ; heli_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_pesawat_mc_1 ; pesawat_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_pesawat_mc_2 ; pesawat_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_jet_mc_1 ; jet_mc ; 1.3 ; anim 1 ; hidename=muncul
+u_jet_mc_2 ; jet_mc ; 1.3 ; anim 2 ; hidename=muncul
+u_archer2_mc_3 ; archer2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_archer2_mc_4 ; archer2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_sword2_mc_3 ; sword2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_sword2_mc_4 ; sword2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_sword2_mc2_3 ; sword2_mc2 ; 1.3 ; anim 3 ; hidename=muncul
+u_sword2_mc2_4 ; sword2_mc2 ; 1.3 ; anim 4 ; hidename=muncul
+u_sword2_mc3_3 ; sword2_mc3 ; 1.3 ; anim 3 ; hidename=muncul
+u_sword2_mc3_4 ; sword2_mc3 ; 1.3 ; anim 4 ; hidename=muncul
+u_horse2_mc_3 ; horse2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_horse2_mc_4 ; horse2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_rifle2_mc_3 ; rifle2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_rifle2_mc_4 ; rifle2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_bomberman2_mc_3 ; bomberman2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_bomberman2_mc_4 ; bomberman2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_bomberman2_mc2_3 ; bomberman2_mc2 ; 1.3 ; anim 3 ; hidename=muncul
+u_bomberman2_mc2_4 ; bomberman2_mc2 ; 1.3 ; anim 4 ; hidename=muncul
+u_bomberman2_mc3_3 ; bomberman2_mc3 ; 1.3 ; anim 3 ; hidename=muncul
+u_bomberman2_mc3_4 ; bomberman2_mc3 ; 1.3 ; anim 4 ; hidename=muncul
+u_motor2_mc_3 ; motor2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_motor2_mc_4 ; motor2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_jip2_mc_3 ; jip2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_jip2_mc_4 ; jip2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_truk2_mc_3 ; truk2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_truk2_mc_4 ; truk2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_tank2_mc_3 ; tank2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_tank2_mc_4 ; tank2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_ship2_mc_3 ; ship2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_ship2_mc_4 ; ship2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_destroyer2_mc_3 ; destroyer2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_destroyer2_mc_4 ; destroyer2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_selam2_mc_3 ; selam2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_selam2_mc_4 ; selam2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_heli2_mc_3 ; heli2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_heli2_mc_4 ; heli2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_pesawat2_mc_3 ; pesawat2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_pesawat2_mc_4 ; pesawat2_mc ; 1.3 ; anim 4 ; hidename=muncul
+u_jet2_mc_3 ; jet2_mc ; 1.3 ; anim 3 ; hidename=muncul
+u_jet2_mc_4 ; jet2_mc ; 1.3 ; anim 4 ; hidename=muncul
+# deaths
+d_mati1_mc1_1 ; mati1_mc1 ; 1.3 ; anim 1
+d_mati1_mc1_2 ; mati1_mc1 ; 1.3 ; anim 2
+d_mati1_mc2_1 ; mati1_mc2 ; 1.3 ; anim 1
+d_mati1_mc2_2 ; mati1_mc2 ; 1.3 ; anim 2
+d_mati1_mc3_1 ; mati1_mc3 ; 1.3 ; anim 1
+d_mati1_mc3_2 ; mati1_mc3 ; 1.3 ; anim 2
+d_xmati1_mc1_1 ; xmati1_mc1 ; 1.3 ; anim 1
+d_xmati1_mc1_2 ; xmati1_mc1 ; 1.3 ; anim 2
+d_xmati1_mc2_1 ; xmati1_mc2 ; 1.3 ; anim 1
+d_xmati1_mc2_2 ; xmati1_mc2 ; 1.3 ; anim 2
+d_xmati1_mc3_1 ; xmati1_mc3 ; 1.3 ; anim 1
+d_xmati1_mc3_2 ; xmati1_mc3 ; 1.3 ; anim 2
+d_mati3_mc1_1 ; mati3_mc1 ; 1.3 ; anim 1
+d_mati3_mc1_2 ; mati3_mc1 ; 1.3 ; anim 2
+d_ymati1_mc_1 ; ymati1_mc ; 1.3 ; anim 1
+d_ymati1_mc_2 ; ymati1_mc ; 1.3 ; anim 2
+d_mati2_mc1_3 ; mati2_mc1 ; 1.3 ; anim 3
+d_mati2_mc1_4 ; mati2_mc1 ; 1.3 ; anim 4
+d_mati2_mc2_3 ; mati2_mc2 ; 1.3 ; anim 3
+d_mati2_mc2_4 ; mati2_mc2 ; 1.3 ; anim 4
+d_mati2_mc3_3 ; mati2_mc3 ; 1.3 ; anim 3
+d_mati2_mc3_4 ; mati2_mc3 ; 1.3 ; anim 4
+d_xmati2_mc1_3 ; xmati2_mc1 ; 1.3 ; anim 3
+d_xmati2_mc1_4 ; xmati2_mc1 ; 1.3 ; anim 4
+d_xmati2_mc2_3 ; xmati2_mc2 ; 1.3 ; anim 3
+d_xmati2_mc2_4 ; xmati2_mc2 ; 1.3 ; anim 4
+d_xmati2_mc3_3 ; xmati2_mc3 ; 1.3 ; anim 3
+d_xmati2_mc3_4 ; xmati2_mc3 ; 1.3 ; anim 4
+d_mati3_mc2_3 ; mati3_mc2 ; 1.3 ; anim 3
+d_mati3_mc2_4 ; mati3_mc2 ; 1.3 ; anim 4
+d_ymati2_mc_3 ; ymati2_mc ; 1.3 ; anim 3
+d_ymati2_mc_4 ; ymati2_mc ; 1.3 ; anim 4
+# spawn bar parts
+muncul_frame ; #1946 ; 1.3 ; frame 1 0 ; hide=1
+muncul_bar ; #1945 ; 1.3 ; frame 1 0
+muncul_e ; #1774 ; 1.3 ; frame 1 0
+# tiles
+t_rumput5_mc ; rumput5_mc ; 3.3 ; frames 1 2
+t_rumput2_mc ; rumput2_mc ; 3.3 ; frames 1 2
+t_tanah2_mc ; tanah2_mc ; 3.3 ; frames 1 2
+t_tanah4_mc ; tanah4_mc ; 3.3 ; frames 1 2
+t_es0_mc ; es0_mc ; 3.3 ; frames 1 2
+t_laut_mc ; laut_mc ; 3.3 ; frames 1 2
+t_jalan_mc ; jalan_mc ; 3.3 ; frames 1 2
+o_pohon3_mc ; pohon3_mc ; 2.9 ; frame 1 0
+o_pohon4_mc ; pohon4_mc ; 2.9 ; frame 1 0
+o_batu3_mc ; batu3_mc ; 2.9 ; frame 1 0
+o_batu4_mc ; batu4_mc ; 2.9 ; frame 1 0
+o_es3_mc ; es3_mc ; 2.9 ; frame 1 0
+o_es5_mc ; es5_mc ; 2.9 ; frame 1 0
+c_istana1_mc ; istana1_mc ; 2.9 ; frames 1 65 ; hide=138,142
+c_istana2_mc ; istana2_mc ; 2.9 ; frames 1 65 ; hide=66,70
+w_tower1 ; tower1_mc ; 4 ; frame 1 0
+w_tower2 ; tower2_mc ; 4 ; frame 1 0
+w_tower3 ; tower3_mc ; 4 ; frame 1 0
+w_tower4 ; tower4_mc ; 4 ; frame 1 0
+w_tower5 ; tower5_mc ; 4 ; frame 1 0
+w_tower6 ; tower6_mc ; 4 ; frame 1 0
+w_tower7 ; tower7_mc ; 4 ; frame 1 0
+w_tower8 ; tower8_mc ; 4 ; frame 1 0
+w_tower9 ; tower9_mc ; 4 ; frame 1 0
+w_tower10 ; tower10_mc ; 4 ; frame 1 0
+w_tower11 ; tower11_mc ; 4 ; frame 1 0
+w_tower12 ; tower12_mc ; 4 ; frame 1 0
+w_tower13 ; tower13_mc ; 4 ; frame 1 0
+w_tower14 ; tower14_mc ; 4 ; frame 1 0
+w_tower15 ; tower15_mc ; 4 ; frame 1 0
+# projectiles
+p_panah_mc ; panah_mc ; 1 ; anim 1
+p_panah2_mc ; panah2_mc ; 1 ; anim 1
+p_panah3_mc ; panah3_mc ; 1 ; anim 1
+p_meteor_mc ; meteor_mc ; 1 ; anim 1
+p_listrik_mc ; listrik_mc ; 1 ; anim 1
+p_pedang_mc ; pedang_mc ; 1 ; frame 1 0
+p_pedang_mc2 ; pedang_mc2 ; 1 ; frame 1 0
+p_pedang_mc3 ; pedang_mc3 ; 1 ; frame 1 0
+p_gun_mc ; gun_mc ; 1 ; frame 1 0
+p_gun2_mc ; gun2_mc ; 1 ; frame 1 0
+p_bomb_mc ; bomb_mc ; 1 ; frame 1 0
+p_granat_mc ; granat_mc ; 1 ; frame 1 0
+p_granat2_mc ; granat2_mc ; 1 ; frame 1 0
+p_canon_mc ; canon_mc ; 1 ; frame 1 0
+p_batu_mc ; batu_mc ; 1 ; frame 1 0
+p_misil_mc ; misil_mc ; 1 ; frame 1 0
+p_laser_mc ; laser_mc ; 1 ; frame 1 0
+p_ion_mc ; ion_mc ; 1 ; frame 1 0
+p_ion2_mc ; ion2_mc ; 1 ; frame 1 0
+p_sonic_mc ; sonic_mc ; 1 ; frame 1 0
+p_atom_mc ; atom_mc ; 1 ; frame 1 0
+p_tesla_mc ; tesla_mc ; 1 ; frame 1 0
+p_dinamit_mc ; dinamit_mc ; 1 ; frame 1 0
+p_water_mc ; water_mc ; 1 ; frame 1 0
+p_api_mc ; api_mc ; 1 ; frame 1 0
+p_es_mc ; es_mc ; 1 ; frames 1 10
+# effects
+e_meledak_mc ; meledak_mc ; 2 ; frames 1 15
+e_ledak_mc ; ledak_mc ; 1.5 ; frames 1 0
+e_kilat_mc ; kilat_mc ; 1.5 ; frames 1 0
+e_ledakson_mc ; ledakson_mc ; 1.5 ; frames 1 0
+e_ledakion ; ledakion ; 1.5 ; frames 1 0
+e_ledakion2 ; ledakion2 ; 1.5 ; frames 1 0
+e_ledakion_mc ; ledakion_mc ; 1.5 ; frames 1 0
+e_ledakion_mc2 ; ledakion_mc2 ; 1.5 ; frames 1 0
+e_asap_mc ; asap_mc ; 1 ; frame 1 0
+e_asap2_mc ; asap2_mc ; 1 ; frame 1 0
+e_air2_mc ; air2_mc ; 1 ; frames 1 15
+e_serpih1 ; serpih1 ; 0.3 ; frame 1 0
+e_serpih2 ; serpih2 ; 0.3 ; frame 1 0
+e_serpih3 ; serpih3 ; 0.3 ; frame 1 0
+e_serpih4 ; serpih4 ; 0.3 ; frame 1 0
+e_serpih5 ; serpih5 ; 0.3 ; frame 1 0
+e_serpih6 ; serpih6 ; 0.3 ; frame 1 0
+e_serpih7 ; serpih7 ; 0.3 ; frame 1 0
+e_serpih8 ; serpih8 ; 0.3 ; frame 1 0
+e_serpih9 ; serpih9 ; 0.3 ; frame 1 0
+e_serpih10 ; serpih10 ; 0.3 ; frame 1 0
+e_serpih11 ; serpih11 ; 0.3 ; frame 1 0
+e_serpih12 ; serpih12 ; 0.3 ; frame 1 0
+e_darah_mc ; darah_mc ; 2 ; frames 1 0
+e_darah2_mc ; darah2_mc ; 2 ; frames 1 0
+e_water2_mc ; water2_mc ; 2 ; frames 1 0
+e_ledakatom_mc ; ledakatom_mc ; 2 ; frames 1 0
+e_lis_mc ; lis_mc ; 2 ; frames 1 0
+e_listesla_mc ; listesla_mc ; 2 ; frames 1 0
+e_xpanah_mc ; xpanah_mc ; 2 ; frames 1 0
+e_splash_mc ; splash_mc ; 2 ; frames 1 0
+e_api2_mc ; api2_mc ; 0.4 ; frames 1 35
+# HUD (zoom 2)
+box_959 ; #959 ; 2 ; frames 1 2
+box_961 ; #961 ; 2 ; frames 1 2
+box_963 ; #963 ; 2 ; frames 1 2
+box_970 ; #970 ; 2 ; frames 1 2
+box_973 ; #973 ; 2 ; frames 1 2
+box_978 ; #978 ; 2 ; frames 1 2
+box_980 ; #980 ; 2 ; frames 1 2
+box_984 ; #984 ; 2 ; frames 1 2
+box_989 ; #989 ; 2 ; frames 1 2
+box_993 ; #993 ; 2 ; frames 1 2
+box_996 ; #996 ; 2 ; frames 1 2
+box_999 ; #999 ; 2 ; frames 1 2
+box_1004 ; #1004 ; 2 ; frames 1 2
+box_1006 ; #1006 ; 2 ; frames 1 2
+box_1007 ; #1007 ; 2 ; frames 1 2
+box_1012 ; #1012 ; 2 ; frames 1 2
+box_1020 ; #1020 ; 2 ; frames 1 2
+box_1023 ; #1023 ; 2 ; frames 1 2
+box_1026 ; #1026 ; 2 ; frames 1 2
+box_1030 ; #1030 ; 2 ; frames 1 2
+box_1035 ; #1035 ; 2 ; frames 1 2
+box_1036 ; #1036 ; 2 ; frames 1 2
+box_1040 ; #1040 ; 2 ; frames 1 2
+box_1045 ; #1045 ; 2 ; frames 1 2
+box_1050 ; #1050 ; 2 ; frames 1 2
+box_1051 ; #1051 ; 2 ; frames 1 2
+box_1055 ; #1055 ; 2 ; frames 1 2
+box_1059 ; #1059 ; 2 ; frames 1 2
+box_1065 ; #1065 ; 2 ; frames 1 2
+box_1069 ; #1069 ; 2 ; frames 1 2
+box_1072 ; #1072 ; 2 ; frames 1 2
+box_1078 ; #1078 ; 2 ; frames 1 2
+box_1085 ; #1085 ; 2 ; frames 1 2
+box_1090 ; #1090 ; 2 ; frames 1 2
+box_1093 ; #1093 ; 2 ; frames 1 2
+box_1098 ; #1098 ; 2 ; frames 1 2
+box_1103 ; #1103 ; 2 ; frames 1 2
+box_1107 ; #1107 ; 2 ; frames 1 2
+box_1108 ; #1108 ; 2 ; frames 1 2
+box_1112 ; #1112 ; 2 ; frames 1 2
+box_1117 ; #1117 ; 2 ; frames 1 2
+box_1121 ; #1121 ; 2 ; frames 1 2
+box_1122 ; #1122 ; 2 ; frames 1 2
+box_1127 ; #1127 ; 2 ; frames 1 2
+box_1132 ; #1132 ; 2 ; frames 1 2
+box_1135 ; #1135 ; 2 ; frames 1 2
+box_1138 ; #1138 ; 2 ; frames 1 2
+box_1144 ; #1144 ; 2 ; frames 1 2
+box_1149 ; #1149 ; 2 ; frames 1 2
+box_1150 ; #1150 ; 2 ; frames 1 2
+box_1152 ; #1152 ; 2 ; frames 1 2
+box_1157 ; #1157 ; 2 ; frames 1 2
+box_1162 ; #1162 ; 2 ; frames 1 2
+box_1164 ; #1164 ; 2 ; frames 1 2
+box_1167 ; #1167 ; 2 ; frames 1 2
+box_1173 ; #1173 ; 2 ; frames 1 2
+box_1179 ; #1179 ; 2 ; frames 1 2
+box_1182 ; #1182 ; 2 ; frames 1 2
+box_1185 ; #1185 ; 2 ; frames 1 2
+box_1189 ; #1189 ; 2 ; frames 1 2
+hud_next ; #956 ; 2 ; frames 1 2
+hud_prev ; #1016 ; 2 ; frames 1 2
+special ; special_mc ; 2 ; frames 1 3 ; hide=4,30,31
+special_menu ; #2244 ; 2 ; frames 1 15
+pause_bg ; pause_mc ; 1.8 ; frame 1 0 ; hide=4,9,20,22,24,30,32,37
+ui_option ; #2260 ; 1.8 ; frames 1 2
+ui_default_btn ; #2268 ; 1.8 ; frames 1 2
+# menus
+menu_91 ; root ; 1.8 ; frame 91 0 ; rect=0,0,800,600 hide=17,50,65,156
+menu_92 ; root ; 1.8 ; frame 92 0 ; rect=0,0,800,600
+menu_94 ; root ; 1.8 ; frame 94 0 ; rect=0,0,800,600
+menu_95 ; root ; 1.8 ; frame 95 0 ; rect=0,0,800,600
+menu_96 ; root ; 1.8 ; frame 96 0 ; rect=0,0,800,600 hide=25,30,40,42,44,50,52,72
+hud_bar ; frame_mc ; 2 ; frame 1 0 ; hide=27,30,33,36,40,41,42,43,44,47,48,51,52,59,60,65,66,69,70,73,74,78,79,88,89,92,330,331,332
+hud_demo ; frame_mc ; 2 ; frame 10 0 ; hide=43,330,331,332
+ui_slider_track ; #1689 ; 1.8 ; frame 1 0 ; hide=2,4
+ui_slider_indi ; #1688 ; 1.8 ; frame 1 0
+menu_93 ; root ; 1.8 ; time 93 3 ; rect=0,0,800,600 hide=42,44,46,48
+menu_98 ; root ; 1.8 ; frame 98 0 ; rect=0,0,800,600
+menu_99 ; root ; 1.8 ; frame 99 0 ; rect=0,0,800,600 hide=2,3
+menu_100 ; root ; 1.8 ; frame 100 0 ; rect=0,0,800,600 hide=4,5,6,11
+menu_101 ; root ; 1.8 ; frame 101 0 ; rect=0,0,800,600 hide=2,3,12,13,14,19
+castlebar_p_frame ; #2133 ; 2.9 ; frame 1 0 ; hide=1
+castlebar_p_fill ; #2132 ; 2.9 ; frame 1 0
+castlebar_e_frame ; #1208 ; 2.9 ; frame 1 0 ; hidename=bar_mc
+ui_slider_knob ; #1686 ; 1.8 ; frame 1 0
+castlebar_e_fill ; #1206 ; 2.9 ; frame 1 0
+muncul_bar_e ; #1772 ; 1.3 ; frame 1 0

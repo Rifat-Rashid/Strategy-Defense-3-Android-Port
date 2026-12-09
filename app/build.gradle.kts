@@ -1,0 +1,75 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+val gdxVersion = libs.versions.gdx.get()
+
+android {
+    namespace = "com.tower.defense"
+    compileSdk {
+        version = release(37)
+    }
+
+    defaultConfig {
+        applicationId = "com.tower.defense"
+        minSdk = 24
+        targetSdk = 37
+        versionCode = 1
+        versionName = "1.0.0-beta.1"
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            optimization {
+                enable = true
+                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    sourceSets {
+        getByName("main") {
+            assets.directories.add("src/main/assets")
+            jniLibs.directories.add(layout.buildDirectory.dir("generated/gdxNatives").get().asFile.path)
+        }
+    }
+}
+
+// libGDX native .so files are shipped as classifier jars (flat, no ABI folder); one configuration per ABI
+// so each can be extracted into <jniLibs>/<abi>/.
+val abis = listOf("armeabi-v7a", "arm64-v8a", "x86", "x86_64")
+val nativesConfigs = abis.associateWith { abi -> configurations.create("natives-$abi") }
+
+dependencies {
+    implementation("com.badlogicgames.gdx:gdx:$gdxVersion")
+    implementation("com.badlogicgames.gdx:gdx-backend-android:$gdxVersion")
+    implementation("com.badlogicgames.gdx:gdx-freetype:$gdxVersion")
+
+    for (abi in abis) {
+        add("natives-$abi", "com.badlogicgames.gdx:gdx-platform:$gdxVersion:natives-$abi")
+        add("natives-$abi", "com.badlogicgames.gdx:gdx-freetype-platform:$gdxVersion:natives-$abi")
+    }
+
+    testImplementation(libs.junit)
+    androidTestImplementation(libs.espresso.core)
+    androidTestImplementation(libs.ext.junit)
+}
+
+val copyGdxNatives = tasks.register<Sync>("copyGdxNatives") {
+    into(layout.buildDirectory.dir("generated/gdxNatives"))
+    for ((abi, cfg) in nativesConfigs) {
+        from(cfg.incoming.files.elements.map { files -> files.map { zipTree(it.asFile) } }) {
+            include("**/*.so")
+            into(abi)
+        }
+    }
+    includeEmptyDirs = false
+}
+
+tasks.named("preBuild") { dependsOn(copyGdxNatives) }

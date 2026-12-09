@@ -1,0 +1,21 @@
+cat | clipDepth masks placements | ct placements (alpha-mult only / rgb-mult / rgb-add) | translucent solid fills | gradient shapes (linear/radial) | bitmap fills (smoothed 0x41 / repeat 0x40) | strokes(shapes with lines)
+box       clip=  0 ct(alpha=   0 rgbMul=  0 rgbAdd=  0) translucentFill= 24 grad(lin=  2,rad=  6) bmpfill(smooth= 19,repeat= 6) stroke= 35
+btn       clip=  0 ct(alpha=   0 rgbMul=  0 rgbAdd=  0) translucentFill=  3 grad(lin=  3,rad=  8) bmpfill(smooth=  1,repeat= 0) stroke=  0
+c         clip=  0 ct(alpha=   0 rgbMul= 33 rgbAdd=  0) translucentFill= 55 grad(lin=  0,rad=  0) bmpfill(smooth=  1,repeat= 0) stroke=  2
+castlebar clip=  0 ct(alpha=   0 rgbMul=  0 rgbAdd=  0) translucentFill=  0 grad(lin=  0,rad=  0) bmpfill(smooth=  0,repeat= 0) stroke=  1
+d         clip=  0 ct(alpha= 163 rgbMul=  0 rgbAdd=  0) translucentFill=  0 grad(lin=  0,rad=  0) bmpfill(smooth= 10,repeat= 0) stroke=  0
+e         clip=  0 ct(alpha= 210 rgbMul=  8 rgbAdd= 16) translucentFill=  9 grad(lin=  0,rad=  6) bmpfill(smooth= 28,repeat= 0) stroke=  1
+hud       clip=  0 ct(alpha=  20 rgbMul=  0 rgbAdd=  0) translucentFill= 24 grad(lin=  3,rad=  9) bmpfill(smooth= 19,repeat= 6) stroke= 39
+muncul    clip=  0 ct(alpha=   0 rgbMul=  0 rgbAdd=  0) translucentFill=  0 grad(lin=  0,rad=  0) bmpfill(smooth=  0,repeat= 0) stroke=  1
+o         clip=  0 ct(alpha=   0 rgbMul=  0 rgbAdd=  0) translucentFill=  4 grad(lin=  0,rad=  0) bmpfill(smooth=  0,repeat= 0) stroke=  0
+p         clip=  0 ct(alpha=  10 rgbMul=  0 rgbAdd= 16) translucentFill= 10 grad(lin=  2,rad=  3) bmpfill(smooth= 12,repeat= 0) stroke=  3
+pause     clip=  0 ct(alpha=   2 rgbMul=  0 rgbAdd=  0) translucentFill=  1 grad(lin=  2,rad=  4) bmpfill(smooth=  0,repeat= 0) stroke=  2
+special   clip=  0 ct(alpha=   2 rgbMul=  1 rgbAdd=  5) translucentFill=  6 grad(lin=  4,rad=  2) bmpfill(smooth=  5,repeat= 0) stroke=  2
+t         clip=  0 ct(alpha=   1 rgbMul= 16 rgbAdd=  2) translucentFill=  1 grad(lin=  6,rad=  0) bmpfill(smooth=  0,repeat= 0) stroke=  1
+title     clip=  0 ct(alpha=   0 rgbMul=  0 rgbAdd=  0) translucentFill=  0 grad(lin=  0,rad=  0) bmpfill(smooth=  1,repeat= 0) stroke=  1
+u         clip=  0 ct(alpha=   0 rgbMul=  0 rgbAdd=  2) translucentFill=  1 grad(lin=  6,rad=  0) bmpfill(smooth=103,repeat= 0) stroke=  1
+ui        clip=  0 ct(alpha=   1 rgbMul=  0 rgbAdd=  0) translucentFill=  1 grad(lin=  2,rad=  4) bmpfill(smooth=  0,repeat= 0) stroke=  2
+w         clip=  0 ct(alpha=   0 rgbMul=  0 rgbAdd=  0) translucentFill= 15 grad(lin=  0,rad=  2) bmpfill(smooth=  0,repeat= 0) stroke=  7
+clip users in shipped closure: []
+rgb-add ct users: [(2196, 'bomb_mc'), (2202, None), (2209, 'laser_mc'), (2232, 'pedang_mc3'), (2244, None), (62, 'listesla_mc'), (823, 'jalan_mc'), (826, 'laut_mc'), (1783, None), (1943, None)]
+line widths (px) in shipped closure [(0.5, 5), (1.0, 13), (2.0, 5), (3.0, 7), (4.0, 26), (5.0, 3)]

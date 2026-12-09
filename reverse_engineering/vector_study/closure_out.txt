@@ -1,0 +1,20 @@
+cat jobs roots | shapes edges | gradShapes | bitmaps(count, SWF bytes, Mpx) | timeline frames
+box       jobs= 60 roots= 60 shapes=  57 edges=  13297 gradShapes=  8 bitmaps= 14 bytes=   63182 Mpx= 0.19 tlframes=77
+btn       jobs= 14 roots= 14 shapes=  30 edges=  21783 gradShapes= 11 bitmaps=  1 bytes=    2130 Mpx= 0.00 tlframes=14
+c         jobs=  2 roots=  2 shapes=  59 edges= 130653 gradShapes=  0 bitmaps=  1 bytes=    1193 Mpx= 0.00 tlframes=135
+castlebar jobs=  4 roots=  4 shapes=   3 edges=     12 gradShapes=  0 bitmaps=  0 bytes=       0 Mpx= 0.00 tlframes=4
+d         jobs= 32 roots= 16 shapes=  10 edges=     40 gradShapes=  0 bitmaps= 10 bytes=   32543 Mpx= 0.08 tlframes=553
+e         jobs= 32 roots= 32 shapes=  63 edges=   7221 gradShapes=  6 bitmaps= 28 bytes=   80139 Mpx= 0.47 tlframes=501
+hud       jobs=  4 roots=  3 shapes=  67 edges=  13766 gradShapes= 12 bitmaps= 14 bytes=   63182 Mpx= 0.19 tlframes=91
+muncul    jobs=  4 roots=  4 shapes=   3 edges=     24 gradShapes=  0 bitmaps=  0 bytes=       0 Mpx= 0.00 tlframes=4
+o         jobs=  6 roots=  6 shapes=   6 edges=   6987 gradShapes=  0 bitmaps=  0 bytes=       0 Mpx= 0.00 tlframes=6
+p         jobs= 26 roots= 26 shapes=  38 edges=   4254 gradShapes=  5 bitmaps= 11 bytes=   58265 Mpx= 0.41 tlframes=105
+pause     jobs=  1 roots=  1 shapes=  15 edges=  28954 gradShapes=  5 bitmaps=  0 bytes=       0 Mpx= 0.00 tlframes=7
+special   jobs=  2 roots=  2 shapes=  24 edges=  10523 gradShapes=  6 bitmaps=  4 bytes=   16051 Mpx= 0.08 tlframes=20
+t         jobs=  7 roots=  7 shapes=  19 edges=   4325 gradShapes=  6 bitmaps=  0 bytes=       0 Mpx= 0.00 tlframes=57
+title     jobs=  2 roots=  2 shapes=   2 edges=   7045 gradShapes=  0 bitmaps=  1 bytes=   47439 Mpx= 0.31 tlframes=2
+u         jobs= 76 roots= 38 shapes= 107 edges=   1077 gradShapes=  6 bitmaps= 97 bytes=  352108 Mpx= 0.94 tlframes=502
+ui        jobs=  5 roots=  5 shapes=   9 edges=   2251 gradShapes=  5 bitmaps=  0 bytes=       0 Mpx= 0.00 tlframes=6
+w         jobs= 15 roots= 15 shapes=  15 edges=   9465 gradShapes=  2 bitmaps=  0 bytes=       0 Mpx= 0.00 tlframes=23
+ALL jobs:  {'shapes': 389, 'sprites': 312, 'edges': 231123, 'grad': 51, 'frames': 1962} 127
+all shapes in swf edges 1004812
