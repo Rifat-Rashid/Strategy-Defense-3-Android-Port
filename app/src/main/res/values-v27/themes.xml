@@ -1,0 +1,6 @@
+<resources>
+    <!-- API 27+: draw into the display cutout area as well. -->
+    <style name="Theme.StrategyDefense" parent="Base.Theme.StrategyDefense">
+        <item name="android:windowLayoutInDisplayCutoutMode">always</item>
+    </style>
+</resources>

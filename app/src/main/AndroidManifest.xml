@@ -11,14 +11,19 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:appCategory="game"
+        tools:targetApi="26"
         android:theme="@style/Theme.StrategyDefense">
 
+        <!-- sensorLandscape is a preference: on large screens Android 16+ may ignore it (lint DiscouragedApi).
+             Any window shape works: Ui keeps the game area between 4:3 and the menu art's width and fills the
+             rest with black bars. -->
         <activity
             android:name=".AndroidLauncher"
             android:exported="true"
             android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize|screenLayout|uiMode|density|smallestScreenSize"
             android:launchMode="singleTask"
             android:screenOrientation="sensorLandscape"
+            tools:ignore="DiscouragedApi"
             android:theme="@style/Theme.StrategyDefense">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

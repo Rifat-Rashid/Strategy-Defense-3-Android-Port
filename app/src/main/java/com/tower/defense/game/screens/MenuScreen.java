@@ -14,6 +14,7 @@ import com.tower.defense.game.Settings;
 import com.tower.defense.game.StrategyDefenseGame;
 import com.tower.defense.game.gfx.Anim;
 import com.tower.defense.game.gfx.Ui;
+import java.util.Locale;
 
 /**
  * Root frames 91-96 and 98-101 of the SWF.
@@ -106,7 +107,9 @@ public final class MenuScreen extends ScreenAdapter {
     private void row(float top, String[] ids, int[] symbols, float maxStep) {
         float step = Math.min(maxStep, (ui.w - 40) / ids.length);
         float x0 = ui.w / 2f - step * (ids.length - 1) / 2f;
-        for (int k = 0; k < ids.length; k++) button(ids[k], symbols[k], x0 + k * step, top, 0.566f * BIG);
+        // on narrow (4:3) screens the spacing shrinks; shrink the buttons with it so labels do not overlap
+        float s = 0.566f * BIG * Math.min(1f, step / maxStep);
+        for (int k = 0; k < ids.length; k++) button(ids[k], symbols[k], x0 + k * step, top, s);
     }
 
     /** x for "back" style buttons, parked in the extended area right of the original stage */
@@ -194,11 +197,11 @@ public final class MenuScreen extends ScreenAdapter {
     }
 
     private float tx(float sx) {
-        return stageFrame() ? sx * 800f / Gdx.graphics.getWidth() : ui.ux(sx);
+        return stageFrame() ? ui.areaX(sx) * 800f / ui.screenW() : ui.ux(sx);
     }
 
     private float ty(float sy) {
-        return stageFrame() ? sy * 800f / Gdx.graphics.getWidth() + scroll : ui.uy(sy);
+        return stageFrame() ? ui.areaY(sy) * 800f / ui.screenW() + scroll : ui.uy(sy);
     }
 
     private float maxScroll() {
@@ -243,12 +246,12 @@ public final class MenuScreen extends ScreenAdapter {
                     return true;
                 }
                 if (stageFrame()) {
-                    if (!scrolling && Math.abs(sy - downSY) > Gdx.graphics.getHeight() * 0.02f) {
+                    if (!scrolling && Math.abs(sy - downSY) > ui.screenH() * 0.02f) {
                         scrolling = true;
                         pressed = null;
                     }
                     if (scrolling) {
-                        scroll = MathUtils.clamp(scroll - (sy - lastSY) * 800f / Gdx.graphics.getWidth(), 0, maxScroll());
+                        scroll = MathUtils.clamp(scroll - (sy - lastSY) * 800f / ui.screenW(), 0, maxScroll());
                     }
                     lastSY = sy;
                 } else if (pressed != null && !pressed.r.contains(x, ty(sy))) {
@@ -396,7 +399,7 @@ public final class MenuScreen extends ScreenAdapter {
                     }, "YOUR NAME", wnama, "");
                 } else if (id.equals("submit") && !submitted) {
                     submitted = true;
-                    st.addScore(wnama, g.xlevel.toUpperCase(), g.lastScore, g.data.maps[g.jenisMaping].name);
+                    st.addScore(wnama, g.xlevel.toUpperCase(Locale.ROOT), g.lastScore, g.data.maps[g.jenisMaping].name);
                 }
                 break;
             default:
@@ -409,8 +412,7 @@ public final class MenuScreen extends ScreenAdapter {
 
     @Override
     public void render(float delta) {
-        Gdx.gl.glClearColor(0, 0, 0, 1);
-        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+        ui.beginFrame(0, 0, 0);
         g.assets.applyQuality(g.settings.jenisQua); // Flash _quality is global
         if (stageFrame()) {
             renderMapSelect();
@@ -470,7 +472,7 @@ public final class MenuScreen extends ScreenAdapter {
     private void renderMapSelect() {
         ui.beginStage(scroll);
         ui.drawStageImageFull("menu_93#" + (g.jenisLand - 1));
-        ui.text("LEVEL: " + g.xlevel.toUpperCase(), 243, 55, 24, Color.WHITE, Align.left);
+        ui.text("LEVEL: " + g.xlevel.toUpperCase(Locale.ROOT), 243, 55, 24, Color.WHITE, Align.left);
         for (int k = 1; k <= 3; k++) drawOption(k == 1 ? 337.1f : k == 2 ? 437.1f : 531.1f, 103.1f, g.jenisLand == k, 1.367f);
         if (pressed != null) ui.rect(pressed.r.x, pressed.r.y, pressed.r.width, pressed.r.height, PRESS);
         float mx = maxScroll();

@@ -17,6 +17,7 @@ import com.tower.defense.game.gfx.BattleRenderer;
 import com.tower.defense.game.gfx.Ui;
 import com.tower.defense.game.sim.Battle;
 import com.tower.defense.game.sim.Clip;
+import java.util.Locale;
 
 /**
  * Root frame 97: the battle. The simulation runs at a fixed 31 Hz (the SWF frame rate).
@@ -49,6 +50,8 @@ public final class BattleScreen extends ScreenAdapter implements Battle.Listener
     // HUD geometry (UI units)
     private static final float BAR_K = 1.15f;
     private float barTop, stripTop;
+    /** smallest readable size for the status message inside the strip; below it the message gets its own line */
+    private static final float MIN_SELECT_SIZE = 18;
     private float boxSize, boxStep, boxX0, boxY;
     private int page;
     private final Rectangle prevR = new Rectangle(), nextR = new Rectangle(), pauseR = new Rectangle(), specialR = new Rectangle();
@@ -481,8 +484,7 @@ public final class BattleScreen extends ScreenAdapter implements Battle.Listener
         }
         if (battle.eraChanged) battle.eraChanged = false;
 
-        Gdx.gl.glClearColor(0.8f, 1f, 1f, 1f); // stage colour #CCFFFF
-        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+        ui.beginFrame(0.8f, 1f, 1f); // stage colour #CCFFFF
         g.assets.applyQuality(g.settings.jenisQua);
         renderer.setView(ui.w, cx, cy, zoom);
         renderer.render(battle);
@@ -516,7 +518,7 @@ public final class BattleScreen extends ScreenAdapter implements Battle.Listener
         // ---- text strip (frame.select / level / delay / money) ----
         ui.rect(0, stripTop, ui.w, 26, STRIP);
         float ty = stripTop + 1;
-        String level = "LEVEL: " + battle.xlevel.toUpperCase();
+        String level = "LEVEL: " + battle.xlevel.toUpperCase(Locale.ROOT);
         ui.text("$ " + battle.money(), ui.w - 12, ty, 27, GOLD, Align.right);
         float mw = ui.textWidth("$ 0000000000", 27);
         ui.text(battle.delayText, ui.w - 24 - mw, ty, 27, Color.WHITE, Align.right);
@@ -526,8 +528,15 @@ public final class BattleScreen extends ScreenAdapter implements Battle.Listener
         if (!battle.demo) {
             float avail = lx - ui.textWidth("LEVEL: EXTREME", 27) - 36;
             float size = 27, tw = ui.textWidth(battle.select, size);
-            if (tw > avail) size = Math.max(16, size * avail / tw);
-            ui.text(battle.select, 12, ty + (27 - size) / 2f, size, Color.WHITE, Align.left);
+            if (tw > avail) size = size * avail / tw;
+            if (size >= MIN_SELECT_SIZE) {
+                ui.text(battle.select, 12, ty + (27 - size) / 2f, size, Color.WHITE, Align.left);
+            } else {
+                // narrow (4:3) screens: the message gets its own line above the strip instead of shrinking away
+                size = Math.min(24, 24 * (ui.w - 24) / ui.textWidth(battle.select, 24));
+                ui.rect(0, stripTop - 26, ui.textWidth(battle.select, size) + 24, 26, STRIP);
+                ui.text(battle.select, 12, stripTop - 25 + (24 - size) / 2f, size, Color.WHITE, Align.left);
+            }
         }
 
         if (!battle.demo) {
@@ -541,7 +550,9 @@ public final class BattleScreen extends ScreenAdapter implements Battle.Listener
                 float s = boxSize / 42f;
                 a.draw(ui.batch, id == downBox ? 1 : 0, bx + 2 * s, boxY + 2 * s, s, s, 0);
                 if (battle.towerMode == id) ui.rect(bx, boxY, boxSize, boxSize, PRESS);
-                ui.text(String.valueOf(g.data.zharga[id]), bx + boxSize / 2f, boxY + boxSize - 21, 22, Color.WHITE, Align.center);
+                String price = String.valueOf(g.data.zharga[id]);
+                float ps = Math.min(22, 22 * (boxStep - 4) / ui.textWidth(price, 22)); // fit narrow boxes
+                ui.text(price, bx + boxSize / 2f, boxY + boxSize - 21 + (22 - ps), ps, Color.WHITE, Align.center);
             }
             // ---- prev / next orbs ----
             if (page > 0) drawOrb("hud_prev", prevR, "prev".equals(downHud));

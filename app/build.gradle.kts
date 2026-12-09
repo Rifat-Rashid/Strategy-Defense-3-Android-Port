@@ -2,8 +2,6 @@ plugins {
     alias(libs.plugins.android.application)
 }
 
-val gdxVersion = libs.versions.gdx.get()
-
 android {
     namespace = "com.tower.defense"
     compileSdk {
@@ -47,13 +45,13 @@ val abis = listOf("armeabi-v7a", "arm64-v8a", "x86", "x86_64")
 val nativesConfigs = abis.associateWith { abi -> configurations.create("natives-$abi") }
 
 dependencies {
-    implementation("com.badlogicgames.gdx:gdx:$gdxVersion")
-    implementation("com.badlogicgames.gdx:gdx-backend-android:$gdxVersion")
-    implementation("com.badlogicgames.gdx:gdx-freetype:$gdxVersion")
+    implementation(libs.gdx)
+    implementation(libs.gdx.backend.android)
+    implementation(libs.gdx.freetype)
 
     for (abi in abis) {
-        add("natives-$abi", "com.badlogicgames.gdx:gdx-platform:$gdxVersion:natives-$abi")
-        add("natives-$abi", "com.badlogicgames.gdx:gdx-freetype-platform:$gdxVersion:natives-$abi")
+        add("natives-$abi", variantOf(libs.gdx.platform) { classifier("natives-$abi") })
+        add("natives-$abi", variantOf(libs.gdx.freetype.platform) { classifier("natives-$abi") })
     }
 
     testImplementation(libs.junit)
