@@ -6,6 +6,7 @@
 <br>
 No emulator, no WebView, no Ruffle, no ActionScript runtime: just Java, libGDX and OpenGL ES.
 
+[![CI](https://github.com/Rifat-Rashid/Strategy-Defense-3-Android-Port/actions/workflows/ci.yml/badge.svg)](https://github.com/Rifat-Rashid/Strategy-Defense-3-Android-Port/actions/workflows/ci.yml)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-17-ED8B00?logo=openjdk&logoColor=white)
 ![libGDX](https://img.shields.io/badge/libGDX-1.14.2-E74A45)
@@ -148,6 +149,21 @@ reverse_engineering/tools/build_assets.sh
 The pipeline was built against the SWF with SHA-256
 `ba33840e24e498688b50eedef8af670d43fc779a7ce3c6135d181be00c317e8a`. Other versions produce a warning,
 and data extraction stops if the code it parses differs.
+
+## Tests
+
+```bash
+./gradlew testDebugUnitTest     # JVM unit tests, about 2 seconds
+./gradlew lintDebug             # Android lint (warnings fail the build)
+```
+
+- **Golden master** (`BattleGoldenTest`): 30 seeded battles with a scripted player on every map and
+  difficulty, plus demo mode. The full simulation state is fingerprinted every 250 ticks and compared with
+  `app/src/test/resources/golden/battle.txt`, so any change in game behaviour fails the build. Regenerate
+  with `-Pgolden.update=true` only for an intended change.
+- **Enemy AI** (`EnemyAiTest`): `ai.json` and the AI decision code checked against the purchase tables in
+  [`docs/ENEMY_AI.md`](docs/ENEMY_AI.md) for every era, every random roll and every money boundary (5,070 cases).
+- Tests that need the generated game data are skipped on a clone without it, which is what CI runs.
 
 ## Repository layout
 

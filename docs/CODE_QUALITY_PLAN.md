@@ -1,6 +1,19 @@
 # Code Quality Improvement Plan
 
-Status: proposal (2026-12-08). No code has been changed for this plan.
+Status: Phases 0–2 done (2026-12-09); Phases 3–6 not started. See [Progress](#progress).
+
+## Progress
+
+| Phase | Status | Notes |
+|---|---|---|
+| 0 Version control | Done | Project folder is a clone of the GitHub repo; work goes through pull requests (#1) |
+| 1 Safety net | Done | `SoundSink`, seeded `Random`, `GameData.Source`; 18 JVM tests in about 2 s: golden master (30 seeded, scripted battles, every map × difficulty plus demo), enemy-AI equivalence (5,070 cases against the tables in `docs/ENEMY_AI.md`), score list and Delay New keypad. A deliberate one-constant change fails the golden master. Data-dependent tests skip without the generated data. *Differs from the plan:* the AI test compares against the documented tables rather than executing the original ActionScript, so it is not the audit's 32,844-case harness |
+| 2 Build hygiene and CI | Done, with two deferrals | Lint 0 issues and warnings fail the build; `javac -Xlint:all -Werror`; `.editorconfig`; game area kept between 4:3 and 2.53:1 with black bars (checked at 20:9, 16:10, 4:3 and 3.2:1); GitHub Actions (build, lint, tests, ruff, script checks) verified on a clean checkout; Dependabot. **Deferred:** Error Prone and Spotless (JDK 25 toolchain; formatter churn). **Not verified:** a real portrait or foldable window — the emulator letterboxes the app to 4:3 instead |
+| 3–6 | Not started | |
+
+Follow-ups found during Phase 2: on 4:3 screens the battle's unit boxes are only about 34 UI units wide (small touch targets); fewer boxes per page or a narrower orb margin would help (Phase 3.5).
+
+
 
 ## 1. Where the project stands
 
