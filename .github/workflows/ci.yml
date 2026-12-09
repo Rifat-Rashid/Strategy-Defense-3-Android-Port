@@ -35,8 +35,8 @@ jobs:
           distribution: temurin
           java-version: 25
 
-      - uses: android-actions/setup-android@v3
-
+      # The Ubuntu runner image ships the Android SDK (ANDROID_HOME) with licences accepted;
+      # Gradle downloads any missing platform or build tools.
       - uses: gradle/actions/setup-gradle@v4
 
       # The game assets and launcher icons are generated from the original SWF and are not in the
