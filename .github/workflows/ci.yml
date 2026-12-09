@@ -18,7 +18,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      # actions/checkout cannot fetch SHA-256 repositories yet, so check out with plain git.
+      - name: Checkout (SHA-256 repository)
+        env:
+          REPO: ${{ github.server_url }}/${{ github.repository }}
+          REF: ${{ github.ref }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "$REPO"
+          git fetch -q --depth=1 origin "$REF"
+          git checkout -q --detach FETCH_HEAD
+          git log -1 --oneline
 
       - uses: actions/setup-java@v4
         with:
@@ -53,7 +63,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      # actions/checkout cannot fetch SHA-256 repositories yet, so check out with plain git.
+      - name: Checkout (SHA-256 repository)
+        env:
+          REPO: ${{ github.server_url }}/${{ github.repository }}
+          REF: ${{ github.ref }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "$REPO"
+          git fetch -q --depth=1 origin "$REF"
+          git checkout -q --detach FETCH_HEAD
+          git log -1 --oneline
 
       - uses: actions/setup-python@v5
         with:
