@@ -128,9 +128,10 @@ public class EnemyAiTest {
     // ------------------------------------------------------------------------------- 2. behaviour
 
     /** A Random whose nextInt(n) answers come from a script; records every bound it is asked for. */
+    @SuppressWarnings("serial") // test double, never serialized
     private static final class ScriptedRandom extends Random {
-        final ArrayDeque<Integer> script = new ArrayDeque<>();
-        final List<Integer> bounds = new ArrayList<>();
+        final transient ArrayDeque<Integer> script = new ArrayDeque<>();
+        final transient List<Integer> bounds = new ArrayList<>();
 
         @Override
         public int nextInt(int bound) {

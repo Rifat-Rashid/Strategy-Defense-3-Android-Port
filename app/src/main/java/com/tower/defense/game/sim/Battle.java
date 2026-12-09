@@ -1190,8 +1190,9 @@ public final class Battle {
         if (Math.sqrt(x1 * x1 + y1 * y1) > speedPeluru) {
             if (c.jenisSen == 11) c.speed += 0.5f;
             if (c.jenisSen == 14) c.rotation += 2;
-            c.x += c.speed * Math.cos(-rot * 0.017453);
-            c.y -= c.speed * Math.sin(-rot * 0.017453);
+            // explicit form of the compound assignment (same double arithmetic, same rounding to float)
+            c.x = (float) (c.x + c.speed * Math.cos(-rot * 0.017453));
+            c.y = (float) (c.y - c.speed * Math.sin(-rot * 0.017453));
             return;
         }
         impact(c, side);

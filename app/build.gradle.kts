@@ -26,6 +26,11 @@ android {
             }
         }
     }
+    lint {
+        // lint must stay clean: any new warning fails the build (CI runs lintDebug)
+        warningsAsErrors = true
+        abortOnError = true
+    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
@@ -78,4 +83,10 @@ tasks.withType<Test>().configureEach {
     // the simulation tests read the generated game data (skipped when it is absent): rerun when it changes
     inputs.files(fileTree("src/main/assets/data")).withPropertyName("gameData").withPathSensitivity(PathSensitivity.RELATIVE)
     inputs.files(fileTree("src/test/resources/golden")).withPropertyName("golden").withPathSensitivity(PathSensitivity.RELATIVE)
+}
+
+// All javac lint checks; warnings fail the build so new ones cannot creep in.
+// ("options" is excluded: it only reports JDK/target-version notices from the toolchain.)
+tasks.withType<JavaCompile>().configureEach {
+    options.compilerArgs.addAll(listOf("-Xlint:all", "-Xlint:-options", "-Werror"))
 }
