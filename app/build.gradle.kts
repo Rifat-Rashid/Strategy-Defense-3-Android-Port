@@ -30,6 +30,9 @@ android {
         // lint must stay clean: any new warning fails the build (CI runs lintDebug)
         warningsAsErrors = true
         abortOnError = true
+        // "a newer version is available" checks query the network and turn red whenever anything is
+        // released; Dependabot opens update PRs instead
+        disable += setOf("AndroidGradlePluginVersion", "GradleDependency", "NewerVersionAvailable")
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
