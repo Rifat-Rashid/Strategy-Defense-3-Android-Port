@@ -17,7 +17,7 @@
 ## Facts for the Play Console
 | Item | Value |
 |---|---|
-| Package | `com.tower.defense` |
+| Package (applicationId) | `com.tower.defense.r` (Java code stays in `com.tower.defense`) |
 | Version | 1.0.0-beta.1 (code 1) |
 | min / target SDK | 24 / 37 |
 | Estimated download (arm64 phone) | ~15.9 MB (assets 14.2 + dex 1.0 + native 0.5 + res 0.2), measured from the bundle's contents. Play's own figure may differ slightly |
