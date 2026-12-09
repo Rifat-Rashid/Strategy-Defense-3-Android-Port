@@ -24,7 +24,6 @@ SIDE = {
 
 def parse_option(cfg, branch_body, in_fallback):
     """branch_body is the body of `if(rand == m)` (or fallback `if(zuang2 >= zharga[a])`)."""
-    money = re.escape(cfg["money"])
     # the body must be exactly one `if(money >= zharga[a])`
     if not in_fallback:
         assert len(branch_body) == 1 and branch_body[0]["type"] == "if", branch_body
@@ -104,10 +103,8 @@ def parse_fallback(cfg, node):
 
 def parse_era(cfg, era, body):
     """body: statements inside `if(pasukanKe == N)`."""
-    texts_before = []
     tower = None
     tower_before = None
-    flag_seen = False
     groups = None
     drand_range = 1
     fallback = None
@@ -212,7 +209,6 @@ def describe_triggers(top_if_hard):
     node = top_if_hard
     cond, body = node["branches"][0]
     assert cond == 'xlevel == "hard" || xlevel == "extreme"', cond
-    texts = []
     assert body[0]["text"] == "wrandom = random(10);"
     t1 = body[1]
     c1, b1 = t1["branches"][0]

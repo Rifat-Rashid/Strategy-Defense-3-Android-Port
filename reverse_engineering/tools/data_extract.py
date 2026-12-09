@@ -669,11 +669,9 @@ def build_technology(src):
     kw = P.function_text(src, "kurangWaktu")
     assert "idWaktu = setInterval(kurangWaktu,1000);" in kw
     assert trans[13]["restartsEraTimer"] is False and all(t["restartsEraTimer"] for t in trans[:13])
-    start_vis = {}
     bf = P.function_text(src, "buatFrame")
     assert re.search(r"pasukanKe == 0\)\s*\{\s*i = 1;\s*while\(i <= 4\)", bf)
     assert re.search(r"pasukanKe >= 3\)\s*\{[^}]*?while\(i <= 12\)", bf, re.S)
-    lvl = {}
     return {
         "eraTimer": {
             "defaultDelaySeconds": 60,

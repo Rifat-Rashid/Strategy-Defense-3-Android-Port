@@ -1,5 +1,5 @@
 """Dedupe rendered frames, stage them for TexturePacker and write sprites.json (anchors)."""
-import os, sys, json, hashlib, shutil
+import os, json, hashlib, shutil
 from PIL import Image
 RE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REN = os.path.join(RE, 'assets', 'rendered')

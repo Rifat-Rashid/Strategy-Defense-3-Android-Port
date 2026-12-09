@@ -1,0 +1,9 @@
+# Python lint for the asset pipeline (reverse_engineering/tools). CI runs `ruff check`.
+# vector_study/ holds one-off research scripts that exec() each other; they are not maintained
+# code (see docs/CODE_QUALITY_PLAN.md, 6.5) and are excluded.
+target-version = "py39"
+extend-exclude = ["reverse_engineering/vector_study"]
+
+[lint]
+# Pyflakes (undefined names, unused imports/variables, ...) and syntax errors
+select = ["F", "E9"]

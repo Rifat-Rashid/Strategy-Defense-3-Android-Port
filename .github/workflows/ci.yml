@@ -1,0 +1,70 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android:
+    name: Android build, lint and unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+
+      - uses: android-actions/setup-android@v3
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      # The game assets and launcher icons are generated from the original SWF and are not in the
+      # repository. The app still compiles without assets; the icons need placeholders for resource
+      # linking. Simulation tests that need the generated game data are skipped automatically.
+      - name: Placeholder launcher icons
+        run: python3 .github/scripts/placeholder_icons.py app/src/main/res
+
+      - name: Lint, unit tests, debug build
+        run: ./gradlew --no-configuration-cache lintDebug testDebugUnitTest assembleDebug
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: |
+            app/build/reports/
+            app/build/test-results/
+          if-no-files-found: ignore
+
+  scripts:
+    name: Pipeline scripts
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ruff
+        run: pipx run ruff check --output-format github .
+
+      - name: Shell syntax
+        run: |
+          for f in $(git ls-files '*.sh'); do bash -n "$f" && echo "ok $f"; done
+
+      - name: Python syntax (all scripts)
+        run: python -m compileall -q reverse_engineering .github/scripts
