@@ -3,7 +3,6 @@ package com.tower.defense.game.sim;
 import com.badlogic.gdx.utils.Array;
 import com.badlogic.gdx.utils.IntArray;
 import com.badlogic.gdx.utils.IntMap;
-import com.tower.defense.game.AudioManager;
 
 import java.util.ArrayList;
 import java.util.Random;
@@ -33,8 +32,8 @@ public final class Battle {
     }
 
     private final GameData data;
-    private final AudioManager audio;
-    private final Random rng = new Random();
+    private final SoundSink audio;
+    private final Random rng;
     private Listener listener;
     private final AnimLengths lengths;
 
@@ -76,7 +75,8 @@ public final class Battle {
     public float istana1 = 20000, istana2 = 20000;
     private boolean xselesai = true;
     public float zuang, zuang2;
-    private boolean buatTower, buatTower2;
+    /** tower already handled this era (package-private for tests) */
+    boolean buatTower, buatTower2;
     private boolean musuhSpecial, jagoanSpecial;
     public boolean xpaused;
     public boolean ended;
@@ -98,8 +98,15 @@ public final class Battle {
     private float tSementara, tSementara2, tWaktu, tAI, tAI2;
     private boolean idSementara = true, idSementara2, idWaktu = true, idAI, idAI2;
 
-    public Battle(GameData data, AudioManager audio, AnimLengths lengths, String level, int map, int land, boolean demo, int delaytime, boolean adaEfek) {
+    public Battle(GameData data, SoundSink audio, AnimLengths lengths, String level, int map, int land, boolean demo, int delaytime, boolean adaEfek) {
+        this(data, audio, lengths, level, map, land, demo, delaytime, adaEfek, new Random());
+    }
+
+    /** @param rng source of every random(n) call; pass a seeded Random to replay a battle exactly */
+    public Battle(GameData data, SoundSink audio, AnimLengths lengths, String level, int map, int land, boolean demo, int delaytime, boolean adaEfek,
+                  Random rng) {
         this.data = data;
+        this.rng = rng;
         this.audio = audio;
         this.lengths = lengths;
         this.xlevel = level;
@@ -1035,7 +1042,8 @@ public final class Battle {
         aiTick(data.demoAi[pasukanKe], 1);
     }
 
-    private void aiTick(GameData.Era e, int side) {
+    /** One AI decision for a side (2 = enemy kompAI, 1 = demo kompAI2). Package-private for tests. */
+    void aiTick(GameData.Era e, int side) {
         if (e.towerBeforeSpawn) aiTower(e.tower, side);
         boolean xadaUang = false;
         int drand = e.drandRange > 1 ? random(e.drandRange) : 0;

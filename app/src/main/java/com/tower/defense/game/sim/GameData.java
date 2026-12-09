@@ -73,9 +73,19 @@ public final class GameData {
     public final Era[] demoAi = new Era[15];
     public final MapDef[] maps = new MapDef[7];
 
+    /** Reads a data file (path relative to the assets folder, e.g. "data/units.json") as text. */
+    public interface Source {
+        String read(String path);
+    }
+
+    /** Loads the tables from the app's assets. */
     public GameData() {
+        this(path -> Gdx.files.internal(path).readString("UTF-8"));
+    }
+
+    public GameData(Source src) {
         JsonReader r = new JsonReader();
-        JsonValue u = r.parse(Gdx.files.internal("data/units.json"));
+        JsonValue u = r.parse(src.read("data/units.json"));
         JsonValue prices = u.get("prices");
         if (prices != null && prices.isArray()) {
             int i = 0;
@@ -100,7 +110,7 @@ public final class GameData {
             units[x.id] = x;
             zharga[x.id] = x.price;
         }
-        JsonValue t = r.parse(Gdx.files.internal("data/towers.json"));
+        JsonValue t = r.parse(src.read("data/towers.json"));
         for (JsonValue v = t.get("towers").child; v != null; v = v.next) {
             Tower x = new Tower();
             x.id = v.getInt("id");
@@ -116,7 +126,7 @@ public final class GameData {
             towers[x.id] = x;
             zharga[x.id] = x.price;
         }
-        JsonValue a = r.parse(Gdx.files.internal("data/abilities.json"));
+        JsonValue a = r.parse(src.read("data/abilities.json"));
         judulSpecial[0] = "";
         for (JsonValue v = a.get("specials").child; v != null; v = v.next) {
             Special s = new Special();
@@ -145,10 +155,10 @@ public final class GameData {
             specials[s.index] = s;
             judulSpecial[s.index] = s.title;
         }
-        JsonValue ai = r.parse(Gdx.files.internal("data/ai.json"));
+        JsonValue ai = r.parse(src.read("data/ai.json"));
         readAi(ai.get("enemy"), enemyAi);
         readAi(ai.get("demo"), demoAi);
-        JsonValue m = r.parse(Gdx.files.internal("data/maps.json"));
+        JsonValue m = r.parse(src.read("data/maps.json"));
         for (JsonValue v = m.get("maps").child; v != null; v = v.next) {
             MapDef d = new MapDef();
             d.id = v.getInt("id");

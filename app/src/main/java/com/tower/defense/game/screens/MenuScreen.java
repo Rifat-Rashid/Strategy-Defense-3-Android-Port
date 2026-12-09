@@ -518,15 +518,15 @@ public final class MenuScreen extends ScreenAdapter {
     private static final Color KEY_BORDER = new Color(0.85f, 0.85f, 0.85f, 1f);
     private static final Color DIM = new Color(0, 0, 0, 0.7f);
     private static final Color WARN = new Color(1f, 0.45f, 0.35f, 1f);
-    private boolean keypad, keyFresh;
-    private String keyEntry = "", keyPressed;
+    private boolean keypad;
+    private String keyPressed;
+    private final DelayEntry delayEntry = new DelayEntry();
     private final Rectangle keyPanel = new Rectangle(), keyField = new Rectangle(), keyCancel = new Rectangle();
     private final Rectangle[] keyRects = new Rectangle[KEYS.length];
 
     private void openKeypad() {
         keypad = true;
-        keyFresh = true; // the first digit replaces the current value
-        keyEntry = String.valueOf(g.settings.delaytime);
+        delayEntry.open(g.settings.delaytime);
         keyPressed = null;
         pressed = null;
         float cx = ui.w / 2f, kw = 120, kh = 58, gap = 12;
@@ -552,32 +552,19 @@ public final class MenuScreen extends ScreenAdapter {
         return null;
     }
 
-    private static boolean validEntry(String e) {
-        if (e.isEmpty()) return false;
-        int v = Integer.parseInt(e);
-        return v >= 10 && v <= 180;
-    }
-
     private void pressKey(String k) {
-        g.audio.klik();
-        switch (k) {
-            case "CANCEL":
-                closeKeypad();
+        switch (delayEntry.press(k)) {
+            case CANCEL:
+                closeKeypad(); // plays the click
                 break;
-            case "DEL":
-                keyFresh = false;
-                if (!keyEntry.isEmpty()) keyEntry = keyEntry.substring(0, keyEntry.length() - 1);
-                break;
-            case "OK":
-                if (!validEntry(keyEntry)) break;
-                g.settings.delaytime = Integer.parseInt(keyEntry);
+            case ACCEPT:
+                g.audio.klik();
+                g.settings.delaytime = delayEntry.value();
                 g.settings.save();
                 keypad = false;
                 break;
             default:
-                if (keyFresh) keyEntry = "";
-                keyFresh = false;
-                if (keyEntry.length() < 3 && !(keyEntry.isEmpty() && k.equals("0"))) keyEntry += k;
+                g.audio.klik();
                 break;
         }
     }
@@ -593,11 +580,12 @@ public final class MenuScreen extends ScreenAdapter {
         Anim title = g.assets.anim("dlg_delay_title");
         float ts = 1.5f;
         drawAt("dlg_delay_title", cx - title.width(0) * ts / 2f, 50, ts, ts);
-        boolean ok = validEntry(keyEntry);
+        String keyEntry = delayEntry.text();
+        boolean ok = delayEntry.valid();
         ui.text(keyEntry.isEmpty() || ok ? "10 - 180 SECONDS" : "ENTER 10 - 180", cx, 128, 20,
                 keyEntry.isEmpty() || ok ? Color.WHITE : WARN, Align.center);
         ui.rect(keyField.x, keyField.y, keyField.width, keyField.height, FIELD);
-        if (keyFresh) ui.rect(keyField.x + 4, keyField.y + 4, keyField.width - 8, keyField.height - 8, PRESS_DARK);
+        if (delayEntry.fresh()) ui.rect(keyField.x + 4, keyField.y + 4, keyField.width - 8, keyField.height - 8, PRESS_DARK);
         ui.text(keyEntry, cx, keyField.y + 6, 42, DARK, Align.center);
         for (int k = 0; k < KEYS.length; k++) drawKey(KEYS[k], keyRects[k], k == 11 && !ok);
         drawKey("CANCEL", keyCancel, false);

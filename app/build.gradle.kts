@@ -73,3 +73,11 @@ val copyGdxNatives = tasks.register<Sync>("copyGdxNatives") {
 }
 
 tasks.named("preBuild") { dependsOn(copyGdxNatives) }
+
+// Unit tests: -Pgolden.update=true regenerates src/test/resources/golden/battle.txt (see BattleGoldenTest)
+tasks.withType<Test>().configureEach {
+    systemProperty("golden.update", providers.gradleProperty("golden.update").getOrElse("false"))
+    // the simulation tests read the generated game data (skipped when it is absent): rerun when it changes
+    inputs.files(fileTree("src/main/assets/data")).withPropertyName("gameData").withPathSensitivity(PathSensitivity.RELATIVE)
+    inputs.files(fileTree("src/test/resources/golden")).withPropertyName("golden").withPathSensitivity(PathSensitivity.RELATIVE)
+}
